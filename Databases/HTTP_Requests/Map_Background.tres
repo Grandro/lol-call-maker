@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://6j0lduh3toc6"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_6nvg6"]
+
+[resource]
+script = ExtResource("1_6nvg6")
+_e_url = "https://raw.communitydragon.org/8.19/game/data/loadingscreen/%s.png"
+_e_file_type = "Image"
+_e_save_to_file = true

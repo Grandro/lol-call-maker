@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddhmg3lh0dslq"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_2ppvx"]
+[ext_resource type="Script" uid="uid://523horcpwhqx" path="res://Scenes/Lanes_Select/Selector/Scripts/Selector.gd" id="1_xwfjb"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="2_2ppvx"]
+
+[node name="Select_Lane" type="Popup"]
+oversampling_override = 1.0
+visible = true
+theme = ExtResource("1_2ppvx")
+script = ExtResource("1_xwfjb")
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = ExtResource("2_2ppvx")
+
+[node name="Scroll" type="ScrollContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 32
+
+[node name="Heading" type="Label" parent="Panel/Scroll/VBox"]
+layout_mode = 2
+text = "SELECT_LANE"
+horizontal_alignment = 1
+
+[node name="Lanes" type="VBoxContainer" parent="Panel/Scroll/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+alignment = 1

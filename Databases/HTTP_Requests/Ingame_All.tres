@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://bj5lm36dok5n7"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_evhmo"]
+
+[resource]
+script = ExtResource("1_evhmo")
+_e_url = "https://127.0.0.1:2999/liveclientdata/allgamedata"
+_e_tls_unsafe = true

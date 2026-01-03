@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://bvbg08m48h2df"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_rv4hf"]
+[ext_resource type="Script" uid="uid://ws8s4jyevp7i" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Scripts/Localization.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cgi4cffk8dei6" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Select_Locale.tscn" id="3_rv4hf"]
+
+[node name="Localization" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_rv4hf")
+script = ExtResource("2")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 32
+
+[node name="Return" type="Button" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "<---"
+
+[node name="VBox" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Scroll" type="ScrollContainer" parent="VBox/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBox" type="HBoxContainer" parent="VBox/VBox/Scroll"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="VBox" type="VBoxContainer" parent="VBox/VBox/Scroll/HBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Columns" type="HBoxContainer" parent="VBox/VBox/Scroll/HBox/VBox"]
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 5
+theme_override_constants/separation = 1
+
+[node name="HDelete_Buttons" type="HBoxContainer" parent="VBox/VBox/Scroll/HBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 370
+
+[node name="Add" type="Button" parent="VBox/VBox/Scroll/HBox/VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "+"
+
+[node name="VDelete_Buttons" type="VBoxContainer" parent="VBox/VBox/Scroll/HBox"]
+layout_mode = 2
+theme_override_constants/separation = 68
+
+[node name="Add" type="Button" parent="VBox/VBox/Scroll/HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "+"
+
+[node name="Select_Locale" parent="." instance=ExtResource("3_rv4hf")]
+visible = false

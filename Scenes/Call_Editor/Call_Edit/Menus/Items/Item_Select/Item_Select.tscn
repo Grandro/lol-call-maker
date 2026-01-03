@@ -1,0 +1,104 @@
+[gd_scene load_steps=5 format=3 uid="uid://cut1rlnrckrvl"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_hwspk"]
+[ext_resource type="Script" uid="uid://dpu4bx6cccjn8" path="res://Scenes/Call_Editor/Call_Edit/Menus/Items/Item_Select/Scripts/Item_Select.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://jqcuwo71yopl" path="res://Scenes/Call_Editor/Sprites/Lens.png" id="3"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="4"]
+
+[node name="Item_Select" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_hwspk")
+script = ExtResource("2")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 67.0
+size_flags_horizontal = 3
+
+[node name="HBox" type="HBoxContainer" parent="HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Lens" type="TextureRect" parent="HBox/HBox"]
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 2
+stretch_mode = 3
+
+[node name="Search" type="LineEdit" parent="HBox/HBox"]
+custom_minimum_size = Vector2(300, 25)
+layout_mode = 2
+
+[node name="Return" type="Button" parent="HBox"]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+text = "<---"
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 84.0
+offset_right = -16.0
+offset_bottom = -16.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Items" type="GridContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 14
+
+[node name="Info" type="Popup" parent="."]
+transparent_bg = true
+oversampling_override = 1.0
+size = Vector2i(400, 500)
+transparent = true
+
+[node name="Panel" type="PanelContainer" parent="Info"]
+offset_right = 400.0
+offset_bottom = 500.0
+theme_override_styles/panel = ExtResource("4")
+
+[node name="VBox" type="VBoxContainer" parent="Info/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Name" type="Label" parent="Info/Panel/VBox"]
+layout_mode = 2
+text = "Name"
+horizontal_alignment = 1
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox"]
+custom_minimum_size = Vector2(368, 145)
+layout_mode = 2
+text = "Desc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Select" type="Button" parent="Info/Panel/VBox"]
+custom_minimum_size = Vector2(133, 49)
+layout_mode = 2
+size_flags_vertical = 10
+text = "SELECT"

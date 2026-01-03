@@ -1,0 +1,72 @@
+[gd_scene load_steps=6 format=3 uid="uid://dyqycw078ecu4"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_23jb4"]
+[ext_resource type="Script" uid="uid://6mvvduvegu52" path="res://Scenes/Call_Editor/Call_Edit/Menus/Champ_Stats/Scripts/Condition_Entry.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://caj33yuoli0g" path="res://Scenes/Float_Edit/Float_Edit.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="5"]
+
+[node name="Condition_Entry" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 3
+theme = ExtResource("1_23jb4")
+theme_override_constants/separation = 32
+script = ExtResource("2")
+
+[node name="Key" type="OptionButton" parent="."]
+custom_minimum_size = Vector2(449, 0)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBox" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(352, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Min"]
+layout_mode = 2
+button_pressed = true
+
+[node name="Desc" type="Label" parent="VBox/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" parent="VBox/Min" instance=ExtResource("3")]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+_e_allow_lesser = true
+_e_allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Max"]
+layout_mode = 2
+button_pressed = true
+
+[node name="Desc" type="Label" parent="VBox/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" parent="VBox/Max" instance=ExtResource("3")]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+_e_allow_lesser = true
+_e_allow_greater = true
+
+[node name="Options" type="OptionButton" parent="."]
+custom_minimum_size = Vector2(352, 0)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Delete" type="TextureButton" parent="."]
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("5")
+texture_hover = ExtResource("4")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://6gm26plwy4l0"]
+
+[ext_resource type="Script" uid="uid://cj0t2cw1epl35" path="res://Scenes/Lanes_Select/Selector/Scripts/Lane_Entry.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_n07ju"]
+
+[node name="Lane_Entry" type="Button"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1268.0
+offset_bottom = -700.0
+size_flags_horizontal = 3
+theme = ExtResource("1_n07ju")
+script = ExtResource("1")

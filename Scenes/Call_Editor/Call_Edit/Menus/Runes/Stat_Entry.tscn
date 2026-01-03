@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://dfs62u6uclldq"]
+
+[ext_resource type="Texture2D" uid="uid://b4dfp4cmc2jcg" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Sprites/Circle_2.png" id="1"]
+[ext_resource type="Script" uid="uid://cbkdsyg6uadej" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Scripts/Stat_Entry.gd" id="2"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="2_kwnnx"]
+[ext_resource type="Material" uid="uid://b8tdl1r47romy" path="res://Global_Resources/Shaders/Grayscale.tres" id="3"]
+
+[node name="Stat_Entry" type="CenterContainer"]
+modulate = Color(0.8, 0.8, 0.8, 1)
+material = ExtResource("3")
+offset_right = 36.0
+offset_bottom = 48.0
+mouse_filter = 2
+theme = ExtResource("2_kwnnx")
+script = ExtResource("2")
+
+[node name="Image" type="TextureButton" parent="."]
+use_parent_material = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+stretch_mode = 5
+
+[node name="Circle" type="TextureRect" parent="."]
+use_parent_material = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 6

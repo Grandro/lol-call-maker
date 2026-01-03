@@ -1,0 +1,70 @@
+[gd_scene load_steps=7 format=3 uid="uid://d151xlc3mh51y"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_2mwvr"]
+[ext_resource type="Script" uid="uid://d1xvau37e0xso" path="res://Scenes/Call_Editor/Settings/Scripts/Settings.gd" id="2_ysub7"]
+[ext_resource type="PackedScene" uid="uid://2aq4uhm4pu7r" path="res://Scenes/Call_Editor/Settings/Menus/General/General.tscn" id="3_5el7v"]
+[ext_resource type="PackedScene" uid="uid://de8ned7e2gqxi" path="res://Scenes/Call_Editor/Settings/Menus/Calls/Menu_Calls.tscn" id="4_6xm61"]
+[ext_resource type="PackedScene" uid="uid://c3ycv12bjd0id" path="res://Scenes/Call_Editor/Types_Editor/Types_Editor.tscn" id="5_0vljt"]
+[ext_resource type="PackedScene" uid="uid://bvbg08m48h2df" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Localization.tscn" id="6_v3d6f"]
+
+[node name="Settings" type="MarginContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_ysub7")
+
+[node name="Menu_Selection" type="ScrollContainer" parent="."]
+custom_minimum_size = Vector2(403, 500)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBox" type="VBoxContainer" parent="Menu_Selection"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme = ExtResource("1_2mwvr")
+
+[node name="Options" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="Load" type="Button" parent="VBox/Options"]
+layout_mode = 2
+text = "LOAD"
+
+[node name="Save" type="Button" parent="VBox/Options"]
+layout_mode = 2
+text = "SAVE"
+
+[node name="Menus" type="MarginContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="General" parent="VBox/Menus" instance=ExtResource("3_5el7v")]
+visible = false
+layout_mode = 2
+
+[node name="Calls" parent="VBox/Menus" instance=ExtResource("4_6xm61")]
+visible = false
+layout_mode = 2
+
+[node name="Types" parent="VBox/Menus" instance=ExtResource("5_0vljt")]
+visible = false
+layout_mode = 2
+_e_active_visible = false
+_e_return_visible = true
+
+[node name="Localization" parent="VBox/Menus" instance=ExtResource("6_v3d6f")]
+visible = false
+layout_mode = 2

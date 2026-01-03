@@ -1,0 +1,80 @@
+[gd_scene load_steps=5 format=3 uid="uid://dhslohtti7vnb"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_o08vw"]
+[ext_resource type="Script" uid="uid://5aobr4uba7a6" path="res://Scenes/Call_Editor/Settings/Menus/Calls/Scripts/Entry.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="4"]
+
+[node name="Entry" type="MarginContainer"]
+custom_minimum_size = Vector2(0, 92)
+offset_right = 1280.0
+offset_bottom = 96.0
+size_flags_horizontal = 3
+mouse_filter = 2
+theme = ExtResource("1_o08vw")
+script = ExtResource("2")
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Select" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 16
+
+[node name="Contents" type="HBoxContainer" parent="Margin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 30
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Contents"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Margin/Contents/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+text = "Name"
+horizontal_alignment = 1
+
+[node name="Created" type="Label" parent="Margin/Contents"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+text = "Created"
+horizontal_alignment = 1
+clip_text = true
+
+[node name="Changed" type="Label" parent="Margin/Contents"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+text = "Changed"
+horizontal_alignment = 1
+clip_text = true
+
+[node name="Lanes" type="Label" parent="Margin/Contents"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lanes"
+horizontal_alignment = 1
+clip_text = true
+
+[node name="State" type="TextureRect" parent="Margin/Contents"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="Delete" type="TextureButton" parent="Margin/Contents"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("3")
+texture_hover = ExtResource("4")
+stretch_mode = 5

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://da4tptivb1q11"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_o38mt"]
+
+[resource]
+script = ExtResource("1_o38mt")
+_e_url = "https://127.0.0.1:%s/lol-lobby/v2/lobby"
+_e_use_league_port = true
+_e_tls_unsafe = true

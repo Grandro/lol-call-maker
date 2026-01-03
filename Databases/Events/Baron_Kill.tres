@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://b7h0rkx02b4et"]
+
+[ext_resource type="Script" uid="uid://tdssqlmir358" path="res://Databases/Events/Event_Data.gd" id="1_jokfn"]
+
+[resource]
+script = ExtResource("1_jokfn")
+_e_loc_id = "CALL_EDITOR_CALL_EDIT_EVENTS_BARON_KILL"
+_e_name = "BaronKill"
+_e_keys = ["ID", "Time", "Stolen", "Killer", "Assisters"]

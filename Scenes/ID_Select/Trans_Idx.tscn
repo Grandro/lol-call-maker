@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3 uid="uid://oq78xs86flak"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_mdove"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="2"]
+[ext_resource type="Script" uid="uid://kj08medst8il" path="res://Scenes/ID_Select/Scripts/Trans_Idx.gd" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="1"]
+
+[node name="Trans_Idx" type="PanelContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1120.0
+offset_bottom = -629.0
+mouse_filter = 2
+theme = ExtResource("1_mdove")
+theme_override_styles/panel = ExtResource("2")
+script = ExtResource("3")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Locale" type="RichTextLabel" parent="VBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/normal = SubResource("1")
+bbcode_enabled = true
+meta_underlined = false
+
+[node name="Trans" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+mouse_filter = 2
+vertical_scroll_mode = 0
+
+[node name="Text" type="Label" parent="VBox/Trans"]
+layout_mode = 2
+size_flags_horizontal = 3

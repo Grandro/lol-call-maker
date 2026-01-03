@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://d3wf7pqpmsxm6"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_rwmny"]
+[ext_resource type="Script" uid="uid://doc2s614ti8po" path="res://Scenes/Main/Lobby/Scripts/Lobby.gd" id="3"]
+
+[node name="Lobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = ExtResource("1_rwmny")
+script = ExtResource("3")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Summoners" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -162.0
+offset_right = 640.0
+offset_bottom = 162.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 245)
+theme_override_constants/separation = 10
+alignment = 1

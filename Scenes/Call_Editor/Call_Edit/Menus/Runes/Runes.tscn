@@ -1,0 +1,544 @@
+[gd_scene load_steps=6 format=3 uid="uid://qahgdqcr6tta"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_sopdt"]
+[ext_resource type="PackedScene" uid="uid://dfs62u6uclldq" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Stat_Entry.tscn" id="2"]
+[ext_resource type="Script" uid="uid://bhcnvmj78r2wn" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Scripts/Runes.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://qx80gsbnd7wr" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Rune_Entry.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://blv4sf5m4bak5" path="res://Scenes/Call_Editor/Call_Edit/Menus/Runes/Dot_Entry.tscn" id="18"]
+
+[node name="Runes" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_sopdt")
+script = ExtResource("9")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 36
+
+[node name="Heading" type="Label" parent="VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_RUNES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Table" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="Left" type="HBoxContainer" parent="VBox/Table"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Progress" type="MarginContainer" parent="VBox/Table/Left"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Table/Left/Progress"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Selected" type="TextureRect" parent="VBox/Table/Left/Progress/VBox"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dots" type="VBoxContainer" parent="VBox/Table/Left/Progress/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="0" parent="VBox/Table/Left/Progress/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="1" parent="VBox/Table/Left/Progress/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="2" parent="VBox/Table/Left/Progress/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="3" parent="VBox/Table/Left/Progress/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="Line" type="MarginContainer" parent="VBox/Table/Left/Progress"]
+show_behind_parent = true
+layout_mode = 2
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_bottom = 32
+
+[node name="BG" type="ColorRect" parent="VBox/Table/Left/Progress/Line"]
+self_modulate = Color(0.501961, 0.501961, 0.501961, 1)
+custom_minimum_size = Vector2(6, 361)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="FG" type="ColorRect" parent="VBox/Table/Left/Progress/Line"]
+custom_minimum_size = Vector2(6, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Table/Left"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="0" type="HBoxContainer" parent="VBox/Table/Left/VBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 25
+
+[node name="0" type="TextureButton" parent="VBox/Table/Left/VBox/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="1" type="TextureButton" parent="VBox/Table/Left/VBox/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="2" type="TextureButton" parent="VBox/Table/Left/VBox/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="3" type="TextureButton" parent="VBox/Table/Left/VBox/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="4" type="TextureButton" parent="VBox/Table/Left/VBox/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="1" type="HBoxContainer" parent="VBox/Table/Left/VBox"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+alignment = 1
+
+[node name="0" parent="VBox/Table/Left/VBox/1" instance=ExtResource("17")]
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Left/VBox/1" instance=ExtResource("17")]
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Left/VBox/1" instance=ExtResource("17")]
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="3" parent="VBox/Table/Left/VBox/1" instance=ExtResource("17")]
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" type="HBoxContainer" parent="VBox/Table/Left/VBox"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Left/VBox/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Left/VBox/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Left/VBox/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="3" type="HBoxContainer" parent="VBox/Table/Left/VBox"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Left/VBox/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Left/VBox/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Left/VBox/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="4" type="HBoxContainer" parent="VBox/Table/Left/VBox"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Left/VBox/4" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Left/VBox/4" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Left/VBox/4" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="Right" type="HBoxContainer" parent="VBox/Table"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Progress" type="VBoxContainer" parent="VBox/Table/Right"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 41
+
+[node name="Up" type="MarginContainer" parent="VBox/Table/Right/Progress"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Table/Right/Progress/Up"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Selected" type="TextureRect" parent="VBox/Table/Right/Progress/Up/VBox"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Dots" type="VBoxContainer" parent="VBox/Table/Right/Progress/Up/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="0" parent="VBox/Table/Right/Progress/Up/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="Circle" parent="VBox/Table/Right/Progress/Up/VBox/Dots/0" index="0"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Selected" parent="VBox/Table/Right/Progress/Up/VBox/Dots/0" index="1"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Image" parent="VBox/Table/Right/Progress/Up/VBox/Dots/0/Selected" index="0"]
+custom_minimum_size = Vector2(24, 24)
+pivot_offset = Vector2(12, 12)
+
+[node name="1" parent="VBox/Table/Right/Progress/Up/VBox/Dots" instance=ExtResource("18")]
+layout_mode = 2
+
+[node name="Circle" parent="VBox/Table/Right/Progress/Up/VBox/Dots/1" index="0"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Selected" parent="VBox/Table/Right/Progress/Up/VBox/Dots/1" index="1"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Image" parent="VBox/Table/Right/Progress/Up/VBox/Dots/1/Selected" index="0"]
+custom_minimum_size = Vector2(24, 24)
+pivot_offset = Vector2(12, 12)
+
+[node name="Line" type="MarginContainer" parent="VBox/Table/Right/Progress/Up"]
+show_behind_parent = true
+layout_mode = 2
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_bottom = 32
+
+[node name="BG" type="ColorRect" parent="VBox/Table/Right/Progress/Up/Line"]
+self_modulate = Color(0.5, 0.5, 0.5, 1)
+custom_minimum_size = Vector2(6, 167)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="FG" type="ColorRect" parent="VBox/Table/Right/Progress/Up/Line"]
+custom_minimum_size = Vector2(6, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Down" type="MarginContainer" parent="VBox/Table/Right/Progress"]
+layout_mode = 2
+
+[node name="Dots" type="VBoxContainer" parent="VBox/Table/Right/Progress/Down"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="0" parent="VBox/Table/Right/Progress/Down/Dots" instance=ExtResource("18")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="Circle" parent="VBox/Table/Right/Progress/Down/Dots/0" index="0"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Selected" parent="VBox/Table/Right/Progress/Down/Dots/0" index="1"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Image" parent="VBox/Table/Right/Progress/Down/Dots/0/Selected" index="0"]
+custom_minimum_size = Vector2(24, 24)
+pivot_offset = Vector2(12, 12)
+
+[node name="1" parent="VBox/Table/Right/Progress/Down/Dots" instance=ExtResource("18")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="Circle" parent="VBox/Table/Right/Progress/Down/Dots/1" index="0"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Selected" parent="VBox/Table/Right/Progress/Down/Dots/1" index="1"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Image" parent="VBox/Table/Right/Progress/Down/Dots/1/Selected" index="0"]
+custom_minimum_size = Vector2(24, 24)
+pivot_offset = Vector2(12, 12)
+
+[node name="2" parent="VBox/Table/Right/Progress/Down/Dots" instance=ExtResource("18")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="Circle" parent="VBox/Table/Right/Progress/Down/Dots/2" index="0"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Selected" parent="VBox/Table/Right/Progress/Down/Dots/2" index="1"]
+custom_minimum_size = Vector2(24, 24)
+
+[node name="Image" parent="VBox/Table/Right/Progress/Down/Dots/2/Selected" index="0"]
+custom_minimum_size = Vector2(24, 24)
+pivot_offset = Vector2(12, 12)
+
+[node name="Line" type="MarginContainer" parent="VBox/Table/Right/Progress/Down"]
+show_behind_parent = true
+layout_mode = 2
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="FG" type="ColorRect" parent="VBox/Table/Right/Progress/Down/Line"]
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Table/Right"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Up" type="VBoxContainer" parent="VBox/Table/Right/VBox"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="0" type="HBoxContainer" parent="VBox/Table/Right/VBox/Up"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 46
+
+[node name="0" type="TextureButton" parent="VBox/Table/Right/VBox/Up/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="1" type="TextureButton" parent="VBox/Table/Right/VBox/Up/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="2" type="TextureButton" parent="VBox/Table/Right/VBox/Up/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="3" type="TextureButton" parent="VBox/Table/Right/VBox/Up/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="4" type="TextureButton" parent="VBox/Table/Right/VBox/Up/0"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="1" type="HBoxContainer" parent="VBox/Table/Right/VBox/Up"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Up/1" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Right/VBox/Up/1" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Right/VBox/Up/1" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" type="HBoxContainer" parent="VBox/Table/Right/VBox/Up"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Up/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Right/VBox/Up/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Right/VBox/Up/2" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="3" type="HBoxContainer" parent="VBox/Table/Right/VBox/Up"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Up/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="1" parent="VBox/Table/Right/VBox/Up/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="2" parent="VBox/Table/Right/VBox/Up/3" instance=ExtResource("17")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+ignore_texture_size = true
+
+[node name="Down" type="VBoxContainer" parent="VBox/Table/Right/VBox"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 0
+
+[node name="0" type="HBoxContainer" parent="VBox/Table/Right/VBox/Down"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_constants/separation = 53
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Down/0" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5008
+_e_stat_name = "statmodsadaptiveforceicon"
+
+[node name="1" parent="VBox/Table/Right/VBox/Down/0" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5005
+_e_stat_name = "statmodsattackspeedicon"
+
+[node name="2" parent="VBox/Table/Right/VBox/Down/0" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5007
+_e_stat_name = "statmodscdrscalingicon"
+
+[node name="1" type="HBoxContainer" parent="VBox/Table/Right/VBox/Down"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_constants/separation = 53
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Down/1" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5008
+_e_stat_name = "statmodsadaptiveforceicon"
+
+[node name="1" parent="VBox/Table/Right/VBox/Down/1" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5010
+_e_stat_name = "statmodsmovementspeedicon"
+
+[node name="2" parent="VBox/Table/Right/VBox/Down/1" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5001
+_e_stat_name = "statmodshealthplusicon"
+
+[node name="2" type="HBoxContainer" parent="VBox/Table/Right/VBox/Down"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_constants/separation = 53
+alignment = 1
+
+[node name="0" parent="VBox/Table/Right/VBox/Down/2" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5011
+_e_stat_name = "statmodshealthscalingicon"
+
+[node name="1" parent="VBox/Table/Right/VBox/Down/2" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5013
+_e_stat_name = "statmodstenacityicon"
+
+[node name="2" parent="VBox/Table/Right/VBox/Down/2" instance=ExtResource("2")]
+layout_mode = 2
+_e_stat_ID = 5001
+_e_stat_name = "statmodshealthplusicon"
+
+[editable path="VBox/Table/Right/Progress/Up/VBox/Dots/0"]
+[editable path="VBox/Table/Right/Progress/Up/VBox/Dots/1"]
+[editable path="VBox/Table/Right/Progress/Down/Dots/0"]
+[editable path="VBox/Table/Right/Progress/Down/Dots/1"]
+[editable path="VBox/Table/Right/Progress/Down/Dots/2"]

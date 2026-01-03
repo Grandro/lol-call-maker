@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://cjksftocv7884"]
+
+[ext_resource type="Script" uid="uid://ekskbwpw02am" path="res://Databases/Champ_Stats/Champ_Stat_Data.gd" id="1_6n6fn"]
+
+[resource]
+script = ExtResource("1_6n6fn")
+_e_loc_id = "STATS_CRIT_CHANCE"

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ck5lwunaexow4"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_v1wik"]
+[ext_resource type="Script" uid="uid://cjwhah4k5oyy2" path="res://Scenes/Call_Editor/Call_Edit/Menus/Abilities/Scripts/Activate_Entry.gd" id="2"]
+
+[node name="Activate_Entry" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_v1wik")
+script = ExtResource("2")
+
+[node name="Value" type="CheckButton" parent="."]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="."]
+layout_mode = 2

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="WebsocketConnData" load_steps=2 format=3 uid="uid://bn0plaibmdroi"]
+
+[ext_resource type="Script" uid="uid://c102dny1cq0uo" path="res://Databases/WebSocket_Conns/WebSocket_Conn_Data.gd" id="1_3xmh8"]
+
+[resource]
+script = ExtResource("1_3xmh8")
+_e_url = "OnJsonApiEvent_lol-champ-select_v1_session"

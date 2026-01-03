@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://drn362mwx08o"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bd6tpsmvgxywf" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Acing_Team/Scripts/Acing_Team.gd" id="2"]
+
+[node name="Acing_Team" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="0" parent="." index="0"]
+layout_mode = 2
+
+[node name="Active" parent="0" index="0"]
+layout_mode = 2
+
+[node name="Select" parent="0" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_ACING_TEAM"
+
+[node name="Team" type="HBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Team" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Team" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_ACING_TEAM"
+
+[node name="Options" type="OptionButton" parent="Team" index="2"]
+layout_mode = 2

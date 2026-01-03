@@ -1,0 +1,72 @@
+[gd_scene load_steps=4 format=3 uid="uid://ctpyxw3nli412"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_hqhij"]
+[ext_resource type="Script" uid="uid://qp31gaq850ya" path="res://Scenes/Call_Editor/Call_Edit/Menus/Time/Scripts/Time.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://yfhxwykebs04" path="res://Scenes/Min_Max_Time_Input/Min_Max_Time_Input.tscn" id="3"]
+
+[node name="Time" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_hqhij")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 48
+
+[node name="VBox" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="Heading" type="Label" parent="VBox/VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_TIME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 48
+
+[node name="Whole_Game" type="HBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+
+[node name="Value" type="CheckButton" parent="VBox/Scroll/VBox/Whole_Game"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Whole_Game"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_TIME_WHOLEGAME"
+
+[node name="Time" parent="VBox/Scroll/VBox" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="Completion" type="HBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+
+[node name="Value" type="CheckButton" parent="VBox/Scroll/VBox/Completion"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Completion"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_TIME_COMPLETION"
+
+[node name="Duration" parent="VBox/Scroll/VBox" instance=ExtResource("3")]
+layout_mode = 2

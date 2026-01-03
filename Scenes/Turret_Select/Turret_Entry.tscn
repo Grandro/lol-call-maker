@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3 uid="uid://cxdwemaj4ymfm"]
+
+[ext_resource type="Texture2D" uid="uid://c25xi5cot6icd" path="res://Scenes/Turret_Select/Sprites/Turret_Red.png" id="1"]
+[ext_resource type="Script" uid="uid://c05wjqskolikp" path="res://Scenes/Turret_Select/Scripts/Turret_Entry.gd" id="2"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="2_cxbhq"]
+[ext_resource type="Material" uid="uid://b8tdl1r47romy" path="res://Global_Resources/Shaders/Grayscale.tres" id="3"]
+
+[node name="Turret_Entry" type="TextureButton"]
+material = ExtResource("3")
+custom_minimum_size = Vector2(36, 36)
+offset_right = 36.0
+offset_bottom = 36.0
+mouse_default_cursor_shape = 2
+theme = ExtResource("2_cxbhq")
+texture_normal = ExtResource("1")
+stretch_mode = 5
+script = ExtResource("2")

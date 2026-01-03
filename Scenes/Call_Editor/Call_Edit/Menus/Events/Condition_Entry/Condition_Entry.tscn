@@ -1,0 +1,109 @@
+[gd_scene load_steps=19 format=3 uid="uid://dq7rhcexwm6hk"]
+
+[ext_resource type="PackedScene" uid="uid://dnr4ywpatyfmo" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/ID/ID.tscn" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_k06u8"]
+[ext_resource type="PackedScene" uid="uid://c4nh3qegyoose" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Time/Time.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dbyqv51m8er3l" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Scripts/Condition_Entry.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://30mf8blkaexl" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Recipient/Recipient.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dimp8d27sewfx" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Killer/Killer.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://b2ntai7x8qtwg" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Assisters/Assisters.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://clypwsxv6h5de" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Turret/Turret.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://ksxcch7sw3ob" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Inhib/Inhib.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://bhr7nxkjy4lo4" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Dragon/Dragon.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://b6bkt075ro27w" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Stolen/Stolen.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://dwkv3yrip0myk" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Victim/Victim.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://ctorlhdkyb04p" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Kill_Streak/Kill_Streak.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://b5yfwexq1yf6a" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Acer/Acer.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://drn362mwx08o" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Acing_Team/Acing_Team.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://bjqyqyrsnlbl2" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Game_Result/Game_Result.tscn" id="16"]
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="18"]
+
+[node name="Condition_Entry" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_k06u8")
+theme_override_constants/separation = 32
+script = ExtResource("3")
+
+[node name="Options" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Keys" type="OptionButton" parent="Options"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Show" type="Button" parent="Options"]
+layout_mode = 2
+text = "HIDE"
+
+[node name="Delete" type="TextureButton" parent="Options"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("17")
+texture_hover = ExtResource("18")
+stretch_mode = 4
+
+[node name="Keys" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="ID" parent="Keys" instance=ExtResource("1")]
+visible = false
+layout_mode = 2
+
+[node name="Time" parent="Keys" instance=ExtResource("2")]
+visible = false
+layout_mode = 2
+
+[node name="Recipient" parent="Keys" instance=ExtResource("4")]
+visible = false
+layout_mode = 2
+
+[node name="Turret" parent="Keys" instance=ExtResource("8")]
+visible = false
+layout_mode = 2
+
+[node name="Inhib" parent="Keys" instance=ExtResource("9")]
+visible = false
+layout_mode = 2
+
+[node name="Dragon" parent="Keys" instance=ExtResource("10")]
+visible = false
+layout_mode = 2
+
+[node name="Stolen" parent="Keys" instance=ExtResource("11")]
+visible = false
+layout_mode = 2
+
+[node name="Victim" parent="Keys" instance=ExtResource("12")]
+visible = false
+layout_mode = 2
+
+[node name="Acer" parent="Keys" instance=ExtResource("14")]
+visible = false
+layout_mode = 2
+
+[node name="Acing_Team" parent="Keys" instance=ExtResource("15")]
+visible = false
+layout_mode = 2
+
+[node name="Killer" parent="Keys" instance=ExtResource("5")]
+visible = false
+layout_mode = 2
+
+[node name="Kill_Streak" parent="Keys" instance=ExtResource("13")]
+visible = false
+layout_mode = 2
+
+[node name="Assisters" parent="Keys" instance=ExtResource("7")]
+visible = false
+layout_mode = 2
+
+[node name="Game_Result" parent="Keys" instance=ExtResource("16")]
+visible = false
+layout_mode = 2

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b4t7u8t2i4key"]
+
+[ext_resource type="Script" uid="uid://6u73gmq4poyt" path="res://Global_Scenes/WebSocket_Handler/Scripts/Conn_Entry.gd" id="1"]
+
+[node name="Conn_Entry" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,89 @@
+[gd_scene load_steps=4 format=3 uid="uid://bjk515gp0wiw4"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_l4y8j"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="2"]
+[ext_resource type="Script" uid="uid://d3fe8thfqsnms" path="res://Scenes/Main/Server_Conn/Scripts/Server_Conn.gd" id="3"]
+
+[node name="Server_Conn" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = ExtResource("1_l4y8j")
+script = ExtResource("3")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 1
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -180.0
+offset_right = 320.0
+offset_bottom = 180.0
+theme_override_styles/panel = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 36
+
+[node name="Heading" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "SERVER_JOINING_HEADING"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBox" type="VBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="IP_Address" type="VBoxContainer" parent="Panel/VBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Heading" type="Label" parent="Panel/VBox/VBox/IP_Address"]
+layout_mode = 2
+text = "IPADRESS"
+
+[node name="Value" type="LineEdit" parent="Panel/VBox/VBox/IP_Address"]
+layout_mode = 2
+text = "82.82.247.119"
+max_length = 15
+caret_blink = true
+
+[node name="Port" type="VBoxContainer" parent="Panel/VBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Heading" type="Label" parent="Panel/VBox/VBox/Port"]
+layout_mode = 2
+text = "PORT"
+
+[node name="Value" type="LineEdit" parent="Panel/VBox/VBox/Port"]
+layout_mode = 2
+text = "61357"
+max_length = 15
+caret_blink = true
+
+[node name="Error" type="Label" parent="Panel/VBox/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.760784, 0.137255, 0.137255, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Join" type="Button" parent="Panel/VBox/VBox"]
+custom_minimum_size = Vector2(144, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "SERVER_JOINING_HEADING"

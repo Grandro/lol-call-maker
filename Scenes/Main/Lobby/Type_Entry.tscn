@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dv0qomqr3dcjc"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_bvblb"]
+[ext_resource type="Script" uid="uid://8ih3e3bsc8p1" path="res://Scenes/Main/Lobby/Scripts/Type_Entry.gd" id="2"]
+
+[node name="Type_Entry" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_bvblb")
+script = ExtResource("2")
+
+[node name="Active" type="CheckBox" parent="."]
+layout_mode = 2
+
+[node name="Value" type="Label" parent="."]
+layout_mode = 2

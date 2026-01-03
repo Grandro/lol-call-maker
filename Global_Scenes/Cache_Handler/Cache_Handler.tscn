@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ciu02s3ii8ij1"]
+
+[ext_resource type="Script" uid="uid://bwdo4puam48op" path="res://Global_Scenes/Cache_Handler/Scripts/Cache_Handler.gd" id="1"]
+
+[node name="Cache_Handler" type="Node"]
+script = ExtResource("1")
+
+[node name="Requests" type="Node" parent="."]

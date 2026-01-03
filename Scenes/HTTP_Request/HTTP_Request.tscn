@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ctx6dn6xtrbll"]
+
+[node name="HTTP_Request" type="HTTPRequest"]
+use_threads = true
+
+[node name="Timeout" type="Timer" parent="."]
+wait_time = 3.0
+autostart = true

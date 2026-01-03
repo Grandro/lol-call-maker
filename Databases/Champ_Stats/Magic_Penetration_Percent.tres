@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://c001f0y5aqmx7"]
+
+[ext_resource type="Script" uid="uid://ekskbwpw02am" path="res://Databases/Champ_Stats/Champ_Stat_Data.gd" id="1_6mvvh"]
+
+[resource]
+script = ExtResource("1_6mvvh")
+_e_loc_id = "STATS_MAGIC_PENETRATION_PERCENT"

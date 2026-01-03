@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://ouj8hnbsx4rw"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_mi3f4"]
+[ext_resource type="Script" uid="uid://bvk3l83eetu7o" path="res://Scenes/Call_Editor/Call_Edit/Scripts/Call_Edit.gd" id="2_v5ckh"]
+
+[node name="Call_Edit" type="MarginContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = ExtResource("1_mi3f4")
+script = ExtResource("2_v5ckh")
+
+[node name="HSplit" type="HSplitContainer" parent="."]
+layout_mode = 2
+split_offset = 200
+dragger_visibility = 1
+
+[node name="VBox" type="VBoxContainer" parent="HSplit"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Return" type="Button" parent="HSplit/VBox"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "<---"
+
+[node name="Options" type="ScrollContainer" parent="HSplit/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Menu_Buttons" type="VBoxContainer" parent="HSplit/VBox/Options"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Panel" type="PanelContainer" parent="HSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Menu" type="MarginContainer" parent="HSplit/Panel"]
+layout_mode = 2

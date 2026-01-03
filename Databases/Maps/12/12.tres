@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MapData" load_steps=5 format=3 uid="uid://nddkuyvny65t"]
+
+[ext_resource type="Script" uid="uid://bqy45vmu3tdb5" path="res://Databases/Maps/Mode_Data.gd" id="1_348hp"]
+[ext_resource type="Resource" uid="uid://bx182ti0kfhux" path="res://Databases/Maps/12/Modes/Aram.tres" id="2_hp6dm"]
+[ext_resource type="Resource" uid="uid://bdenu0dr0vhpj" path="res://Databases/Maps/12/Modes/King_Poro.tres" id="3_fsu1l"]
+[ext_resource type="Script" uid="uid://d2rdnfcyxvtfn" path="res://Databases/Maps/Map_Data.gd" id="8_flg6j"]
+
+[resource]
+script = ExtResource("8_flg6j")
+_e_name = "HOWLINGABYSS"
+_e_modes = Dictionary[String, ExtResource("1_348hp")]({
+"ARAM": ExtResource("2_hp6dm"),
+"KINGPORO": ExtResource("3_fsu1l")
+})
+_e_file_name = "habackground"

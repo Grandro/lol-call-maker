@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://caw267ysck2gt"]
+
+[ext_resource type="Script" uid="uid://bumk10j5l1lv5" path="res://Scenes/Call_Editor/Types_Editor/Scripts/Entry.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_dd3xe"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="3"]
+
+[node name="Entry" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_dd3xe")
+theme_override_constants/separation = 16
+script = ExtResource("1")
+
+[node name="Active" type="CheckButton" parent="."]
+layout_mode = 2
+
+[node name="Input" type="LineEdit" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="Delete" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("3")
+texture_hover = ExtResource("2")
+stretch_mode = 5

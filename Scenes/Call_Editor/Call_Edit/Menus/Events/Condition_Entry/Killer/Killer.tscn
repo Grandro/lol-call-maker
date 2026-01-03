@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3 uid="uid://dimp8d27sewfx"]
+
+[ext_resource type="PackedScene" uid="uid://dxi7qp6hntp7u" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cg1ib2dxmybon" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Killer/Scripts/Killer.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://d2ea5gswi6y5t" path="res://Scenes/Lanes_Select/Lanes_Select.tscn" id="3_7wnmw"]
+
+[node name="Killer" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Select" parent="0" index="1"]
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_KILLER"
+
+[node name="Lanes" type="HBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Lanes" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Lanes" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_KILLER_LANES"
+
+[node name="Value" parent="Lanes" index="2" instance=ExtResource("3_7wnmw")]
+layout_mode = 2
+size_flags_horizontal = 3
+_e_show_player_count = false
+
+[node name="Name" type="HBoxContainer" parent="." index="2"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Name" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Name" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_KILLER_NAME"
+
+[node name="Value" type="LineEdit" parent="Name" index="2"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2

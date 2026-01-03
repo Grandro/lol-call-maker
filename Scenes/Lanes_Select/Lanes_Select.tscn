@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2ea5gswi6y5t"]
+
+[ext_resource type="Script" uid="uid://swbyei3jtm2h" path="res://Scenes/Lanes_Select/Scripts/Lanes_Select.gd" id="1_5j8d5"]
+[ext_resource type="PackedScene" uid="uid://ddhmg3lh0dslq" path="res://Scenes/Lanes_Select/Selector/Selector.tscn" id="2_ppax3"]
+
+[node name="Lanes_Select" type="ScrollContainer"]
+offset_left = 34.0
+offset_right = 34.0
+offset_bottom = 100.0
+follow_focus = true
+vertical_scroll_mode = 0
+script = ExtResource("1_5j8d5")
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Add" type="Button" parent="HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "+"
+
+[node name="Lanes" type="HBoxContainer" parent="HBox"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+
+[node name="Selector" parent="." instance=ExtResource("2_ppax3")]
+visible = false

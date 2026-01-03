@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://clypwsxv6h5de"]
+
+[ext_resource type="PackedScene" uid="uid://dxi7qp6hntp7u" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cwkgpvombcls8" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Turret/Scripts/Turret.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cj3dnpitjj1el" path="res://Scenes/Turret_Select/Turret_Select.tscn" id="3"]
+
+[node name="Turret" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Select" parent="0" index="1"]
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_TURRET"
+
+[node name="Position" type="HBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Position" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Position" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_TURRET_POSITION"
+
+[node name="Select" type="Button" parent="Position" index="2"]
+layout_mode = 2
+text = "SELECT"
+
+[node name="Turrets" type="VBoxContainer" parent="." index="2"]
+layout_mode = 2
+
+[node name="Canvas" type="CanvasLayer" parent="." index="3"]
+
+[node name="Turret_Select" parent="Canvas" index="0" instance=ExtResource("3")]
+visible = false

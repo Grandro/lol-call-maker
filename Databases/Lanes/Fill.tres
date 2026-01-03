@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="LaneData" load_steps=2 format=3 uid="uid://f77qwkv3mlms"]
+
+[ext_resource type="Script" uid="uid://dol45iub4v4ti" path="res://Databases/Lanes/Lane_Data.gd" id="1_axs5l"]
+
+[resource]
+script = ExtResource("1_axs5l")
+_e_name = "fill"
+_e_tags = ["Figther", "Tank", "Mage", "Assassin", "Marksman", "Support"]

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://dqclge8xy3job"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_y3myi"]
+
+[resource]
+script = ExtResource("1_y3myi")
+_e_url = "https://ddragon.leagueoflegends.com/cdn/%s/img/profileicon/%s.png"
+_e_file_type = "Image"
+_e_save_to_file = true
+_e_use_ddragon_version = true

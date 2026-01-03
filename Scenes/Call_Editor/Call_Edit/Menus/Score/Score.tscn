@@ -1,0 +1,293 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqc4qf1ebv0ft"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_045bn"]
+[ext_resource type="Script" uid="uid://xvdcdehmow5w" path="res://Scenes/Call_Editor/Call_Edit/Menus/Score/Scripts/Score.gd" id="2"]
+
+[node name="Score" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_045bn")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 36
+
+[node name="Heading" type="Label" parent="VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_SCORE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 36
+
+[node name="Kills" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="0" type="HBoxContainer" parent="VBox/Scroll/VBox/Kills"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Kills/0"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="VBox/Scroll/VBox/Kills/0"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "CALL_EDITOR_CALL_EDIT_SCORE_KILLS"
+
+[node name="1" type="VBoxContainer" parent="VBox/Scroll/VBox/Kills"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox/Scroll/VBox/Kills/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Kills/1/Min"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Kills/1/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Kills/1/Min"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox/Scroll/VBox/Kills/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Kills/1/Max"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Kills/1/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Kills/1/Max"]
+layout_mode = 2
+allow_greater = true
+
+[node name="Deaths" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="0" type="HBoxContainer" parent="VBox/Scroll/VBox/Deaths"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Deaths/0"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="VBox/Scroll/VBox/Deaths/0"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "CALL_EDITOR_CALL_EDIT_SCORE_DEATHS"
+
+[node name="1" type="VBoxContainer" parent="VBox/Scroll/VBox/Deaths"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox/Scroll/VBox/Deaths/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Deaths/1/Min"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Deaths/1/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Deaths/1/Min"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox/Scroll/VBox/Deaths/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Deaths/1/Max"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Deaths/1/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Deaths/1/Max"]
+layout_mode = 2
+allow_greater = true
+
+[node name="Assists" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="0" type="HBoxContainer" parent="VBox/Scroll/VBox/Assists"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Assists/0"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="VBox/Scroll/VBox/Assists/0"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "CALL_EDITOR_CALL_EDIT_SCORE_ASSISTS"
+
+[node name="1" type="VBoxContainer" parent="VBox/Scroll/VBox/Assists"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox/Scroll/VBox/Assists/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Assists/1/Min"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Assists/1/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Assists/1/Min"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox/Scroll/VBox/Assists/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Assists/1/Max"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Assists/1/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Assists/1/Max"]
+layout_mode = 2
+allow_greater = true
+
+[node name="Creep_Score" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="0" type="HBoxContainer" parent="VBox/Scroll/VBox/Creep_Score"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Creep_Score/0"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="VBox/Scroll/VBox/Creep_Score/0"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "CALL_EDITOR_CALL_EDIT_SCORE_CREEP_SCORE"
+
+[node name="1" type="VBoxContainer" parent="VBox/Scroll/VBox/Creep_Score"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox/Scroll/VBox/Creep_Score/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Creep_Score/1/Min"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Creep_Score/1/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Creep_Score/1/Min"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox/Scroll/VBox/Creep_Score/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Creep_Score/1/Max"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Creep_Score/1/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Creep_Score/1/Max"]
+layout_mode = 2
+allow_greater = true
+
+[node name="Ward_Score" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="0" type="HBoxContainer" parent="VBox/Scroll/VBox/Ward_Score"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Ward_Score/0"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="VBox/Scroll/VBox/Ward_Score/0"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "CALL_EDITOR_CALL_EDIT_SCORE_WARD_SCORE"
+
+[node name="1" type="VBoxContainer" parent="VBox/Scroll/VBox/Ward_Score"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="VBox/Scroll/VBox/Ward_Score/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Ward_Score/1/Min"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Ward_Score/1/Min"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Ward_Score/1/Min"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="VBox/Scroll/VBox/Ward_Score/1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="VBox/Scroll/VBox/Ward_Score/1/Max"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Scroll/VBox/Ward_Score/1/Max"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="VBox/Scroll/VBox/Ward_Score/1/Max"]
+layout_mode = 2
+allow_greater = true

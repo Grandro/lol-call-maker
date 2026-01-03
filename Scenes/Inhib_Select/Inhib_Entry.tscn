@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://bh1gyaiyxvw67"]
+
+[ext_resource type="Script" uid="uid://b4qvv1i8n24kv" path="res://Scenes/Inhib_Select/Scripts/Inhib_Entry.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcl0v1q8ee335" path="res://Scenes/Inhib_Select/Sprites/Inhib_Red.png" id="2"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="2_mfrht"]
+[ext_resource type="Material" uid="uid://b8tdl1r47romy" path="res://Global_Resources/Shaders/Grayscale.tres" id="3"]
+
+[node name="Inhib_Entry" type="TextureButton"]
+material = ExtResource("3")
+custom_minimum_size = Vector2(36, 36)
+offset_right = 36.0
+mouse_default_cursor_shape = 2
+theme = ExtResource("2_mfrht")
+texture_normal = ExtResource("2")
+stretch_mode = 5
+script = ExtResource("1")

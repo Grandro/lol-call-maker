@@ -1,0 +1,15 @@
+Manche Optionen sind sinnlos/sollten verbessert werden 
+- Ein Spieler der einen Call ausführen soll, kann kein Bot sein
+- Den Namen des Mörders/Opfers anzugeben ist sehr selten sinnvoll (zu Lane ändern)
+
+Lokalisierung von Audio-Dateien nicht möglich
+
+Menü für Häufigkeit hinzufügen, damit manche Calls häufiger dran kommen wie andere
+
+Speichern/Laden auch in der Auflistung aller Calls erlauben
+
+Map_ID wird als String gespeichert aber später als Int benötigt, wieso?
+
+Workflow irgendwie verbessern zwischen Lokalisierung und Call-Erstellung
+
+Man kann Calls noch nicht sortieren

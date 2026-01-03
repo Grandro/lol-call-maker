@@ -1,0 +1,80 @@
+[gd_scene load_steps=4 format=3 uid="uid://br2231bljb0tk"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_uov8k"]
+[ext_resource type="Script" uid="uid://bhxkmgg4506iv" path="res://Scenes/Call_Editor/Call_Edit/Menus/Lanes/Scripts/Lanes.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://d2ea5gswi6y5t" path="res://Scenes/Lanes_Select/Lanes_Select.tscn" id="3_kwr1b"]
+
+[node name="Lanes" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_uov8k")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 48
+
+[node name="Heading" type="Label" parent="VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBox" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 96
+
+[node name="Guaranteed" type="VBoxContainer" parent="VBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Heading" type="Label" parent="VBox/VBox/Guaranteed"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES_GUARANTEED"
+
+[node name="Lanes" parent="VBox/VBox/Guaranteed" node_paths=PackedStringArray("_e_selector") instance=ExtResource("3_kwr1b")]
+layout_mode = 2
+_e_selector = NodePath("")
+
+[node name="Rndm" type="VBoxContainer" parent="VBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Heading" type="HBoxContainer" parent="VBox/VBox/Rndm"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Text_1" type="Label" parent="VBox/VBox/Rndm/Heading"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES_RNDM_1"
+
+[node name="Value" type="SpinBox" parent="VBox/VBox/Rndm/Heading"]
+layout_mode = 2
+max_value = 0.0
+
+[node name="Text_2" type="Label" parent="VBox/VBox/Rndm/Heading"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES_RNDM_2"
+
+[node name="Lanes" parent="VBox/VBox/Rndm" node_paths=PackedStringArray("_e_selector") instance=ExtResource("3_kwr1b")]
+layout_mode = 2
+_e_selector = NodePath("")
+
+[node name="Include_Guaranteed" type="HBoxContainer" parent="VBox/VBox/Rndm"]
+layout_mode = 2
+
+[node name="Value" type="CheckButton" parent="VBox/VBox/Rndm/Include_Guaranteed"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/VBox/Rndm/Include_Guaranteed"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES_INCLUDE_GUARANTEED"

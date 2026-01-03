@@ -1,0 +1,115 @@
+[gd_scene load_steps=3 format=3 uid="uid://yfhxwykebs04"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_7in6g"]
+[ext_resource type="Script" uid="uid://clcndsubf3ani" path="res://Scenes/Min_Max_Time_Input/Scripts/Min_Max_Time_Input.gd" id="2"]
+
+[node name="Min_Max_Time_Input" type="VBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_7in6g")
+theme_override_constants/separation = 16
+script = ExtResource("2")
+
+[node name="Min" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Min"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Min"]
+layout_mode = 2
+text = "Min_Desc"
+
+[node name="HBox" type="HBoxContainer" parent="Min"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Hours" type="VBoxContainer" parent="Min/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Min/HBox/Hours"]
+layout_mode = 2
+text = "HOURS"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Min/HBox/Hours"]
+layout_mode = 2
+max_value = 23.0
+
+[node name="Minutes" type="VBoxContainer" parent="Min/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Min/HBox/Minutes"]
+layout_mode = 2
+text = "MINUTES"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Min/HBox/Minutes"]
+layout_mode = 2
+max_value = 59.0
+
+[node name="Seconds" type="VBoxContainer" parent="Min/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Min/HBox/Seconds"]
+layout_mode = 2
+text = "SECONDS"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Min/HBox/Seconds"]
+layout_mode = 2
+max_value = 59.0
+
+[node name="Max" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Max"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Max"]
+layout_mode = 2
+text = "Max_Desc"
+
+[node name="HBox" type="HBoxContainer" parent="Max"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Hours" type="VBoxContainer" parent="Max/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Max/HBox/Hours"]
+layout_mode = 2
+text = "HOURS"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Max/HBox/Hours"]
+layout_mode = 2
+max_value = 23.0
+
+[node name="Minutes" type="VBoxContainer" parent="Max/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Max/HBox/Minutes"]
+layout_mode = 2
+text = "MINUTES"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Max/HBox/Minutes"]
+layout_mode = 2
+max_value = 59.0
+
+[node name="Seconds" type="VBoxContainer" parent="Max/HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Max/HBox/Seconds"]
+layout_mode = 2
+text = "SECONDS"
+horizontal_alignment = 1
+
+[node name="Value" type="SpinBox" parent="Max/HBox/Seconds"]
+layout_mode = 2
+max_value = 59.0

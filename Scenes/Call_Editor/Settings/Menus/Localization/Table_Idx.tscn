@@ -1,0 +1,66 @@
+[gd_scene load_steps=3 format=3 uid="uid://b85oucw77f357"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_vwu84"]
+[ext_resource type="Script" uid="uid://ciqta3qy4v8cu" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Scripts/Table_Idx.gd" id="2"]
+
+[node name="Table_Idx" type="MarginContainer"]
+offset_right = 90.0
+offset_bottom = 56.0
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme = ExtResource("1_vwu84")
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+script = ExtResource("2")
+
+[node name="Input" type="LineEdit" parent="."]
+visible = false
+custom_minimum_size = Vector2(9, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Select_Locale" type="VBoxContainer" parent="."]
+visible = false
+custom_minimum_size = Vector2(95, 94)
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Button" type="Button" parent="Select_Locale"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "SELECT"
+
+[node name="Text" type="Label" parent="Select_Locale"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Top_Left" type="MarginContainer" parent="."]
+custom_minimum_size = Vector2(95, 94)
+layout_mode = 2
+
+[node name="HBox_1" type="HBoxContainer" parent="Top_Left"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+alignment = 1
+
+[node name="ID" type="Label" parent="Top_Left/HBox_1"]
+layout_mode = 2
+text = "ID"
+horizontal_alignment = 1
+
+[node name="HBox_2" type="HBoxContainer" parent="Top_Left"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+alignment = 2
+
+[node name="Locale" type="Label" parent="Top_Left/HBox_2"]
+layout_mode = 2
+text = "LOCALE"
+horizontal_alignment = 1

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MapData" load_steps=10 format=3 uid="uid://cvtbbyonvbhng"]
+
+[ext_resource type="Script" uid="uid://bqy45vmu3tdb5" path="res://Databases/Maps/Mode_Data.gd" id="1_plu20"]
+[ext_resource type="Resource" uid="uid://bpobvru1aujg1" path="res://Databases/Maps/11/Modes/Classic.tres" id="2_k7ei4"]
+[ext_resource type="Script" uid="uid://d2rdnfcyxvtfn" path="res://Databases/Maps/Map_Data.gd" id="2_rcfgi"]
+[ext_resource type="Resource" uid="uid://d163dhjvpcbpj" path="res://Databases/Maps/11/Modes/URF.tres" id="3_ot42l"]
+[ext_resource type="Resource" uid="uid://dpnipbdc0fvs4" path="res://Databases/Maps/11/Modes/Doombots_Teemo.tres" id="4_8mnyr"]
+[ext_resource type="Resource" uid="uid://bodgk5nl0rixi" path="res://Databases/Maps/11/Modes/One_For_All.tres" id="5_j0e7u"]
+[ext_resource type="Resource" uid="uid://cvh5y8jlee2vc" path="res://Databases/Maps/11/Modes/Assassinate.tres" id="6_8iqqt"]
+[ext_resource type="Resource" uid="uid://c4nrbfltl8qrj" path="res://Databases/Maps/11/Modes/ARSR.tres" id="7_5wqlu"]
+[ext_resource type="Resource" uid="uid://c01ym8mmi0blq" path="res://Databases/Maps/11/Modes/Practice_Tool.tres" id="8_ot42l"]
+
+[resource]
+script = ExtResource("2_rcfgi")
+_e_name = "SUMMONERSRIFT"
+_e_modes = Dictionary[String, ExtResource("1_plu20")]({
+"ARSR": ExtResource("7_5wqlu"),
+"ASSASSINATE": ExtResource("6_8iqqt"),
+"CLASSIC": ExtResource("2_k7ei4"),
+"DOOMBOTSTEEMO": ExtResource("4_8mnyr"),
+"ONEFORALL": ExtResource("5_j0e7u"),
+"PRACTICETOOL": ExtResource("8_ot42l"),
+"URF": ExtResource("3_ot42l")
+})
+_e_file_name = "srbackground"

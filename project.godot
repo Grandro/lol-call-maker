@@ -1,0 +1,90 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="LoL Call-Maker"
+run/main_scene="res://Scenes/Title_Screen/Title_Screen.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="LoL Call-Maker"
+config/features=PackedStringArray("4.5")
+config/icon="res://icon.png"
+
+[audio]
+
+general/text_to_speech=true
+
+[autoload]
+
+HTTP_Handler="*res://Global_Scenes/HTTP_Handler/HTTP_Handler.tscn"
+Cache_Handler="*res://Global_Scenes/Cache_Handler/Cache_Handler.tscn"
+Func_Handler="*res://Global_Scenes/Func_Handler/Func_Handler.tscn"
+WebSocket_Handler="*res://Global_Scenes/WebSocket_Handler/WebSocket_Handler.tscn"
+Data_Parser="*res://Global_Scripts/Data_Parser.gd"
+Messages="*res://Global_Scenes/Messages/Messages.tscn"
+Databases="*res://Global_Scenes/Databases/Databases.tscn"
+Global="*res://Global_Scripts/Global.gd"
+
+[debug]
+
+gdscript/warnings/return_value_discarded=false
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=false
+window/energy_saving/keep_screen_on=false
+window/stretch/mode="2d"
+
+[importer_defaults]
+
+texture={
+"compress/bptc_ldr": 0,
+"compress/hdr_mode": 0,
+"compress/lossy_quality": 0.7,
+"compress/mode": 0,
+"compress/normal_map": 0,
+"detect_3d": false,
+"flags/anisotropic": false,
+"flags/filter": false,
+"flags/mipmaps": false,
+"flags/repeat": 0,
+"flags/srgb": 2,
+"process/HDR_as_SRGB": false,
+"process/fix_alpha_border": true,
+"process/invert_color": false,
+"process/premult_alpha": false,
+"size_limit": 0,
+"stream": false,
+"svg/scale": 1.0
+}
+
+[input]
+
+Mouse_Left={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Localization/Localization.de_DE.translation", "res://Localization/Localization.en_US.translation")
+
+[locale]
+
+translations=PackedStringArray("res://Localization/Localization.de_DE.translation", "res://Localization/Localization.en_US.translation")
+locale_filter=[0, []]
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_environment="res://default_env.tres"

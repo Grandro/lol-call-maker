@@ -1,0 +1,183 @@
+[gd_scene load_steps=8 format=3 uid="uid://r771xyj4i7q0"]
+
+[ext_resource type="Script" uid="uid://dbgp6px41ilbx" path="res://Scenes/Inhib_Select/Scripts/Inhib_Select.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_wl7ni"]
+[ext_resource type="Texture2D" uid="uid://c6w3m1o1tq5og" path="res://Global_Resources/Sprites/Maps/11.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://bh1gyaiyxvw67" path="res://Scenes/Inhib_Select/Inhib_Entry.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://pbyt0ax1mucx" path="res://Scenes/Inhib_Select/Sprites/Inhib_Blue.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c74cjaj508mfi" path="res://Global_Resources/Sprites/Maps/12.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cwnyptt8g72xl" path="res://Global_Resources/Sprites/Maps/21.png" id="6"]
+
+[node name="Inhib_Select" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_wl7ni")
+script = ExtResource("1")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -395.5
+offset_top = -256.0
+offset_right = 395.5
+offset_bottom = 256.0
+theme_override_constants/separation = 32
+
+[node name="SR" type="MarginContainer" parent="HBox"]
+layout_mode = 2
+
+[node name="Map" type="TextureRect" parent="HBox/SR"]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Inhibs" type="Control" parent="HBox/SR"]
+layout_mode = 2
+
+[node name="T2_R1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 454.274
+offset_top = 111.026
+offset_right = 490.274
+offset_bottom = 147.026
+
+[node name="T2_C1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 388.866
+offset_top = 85.9235
+offset_right = 424.866
+offset_bottom = 121.923
+
+[node name="T2_L1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 364.471
+offset_top = 20.5161
+offset_right = 400.471
+offset_bottom = 56.5161
+
+[node name="T1_R1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 111.854
+offset_top = 452.312
+offset_right = 147.854
+offset_bottom = 488.312
+texture_normal = ExtResource("4")
+
+[node name="T1_C1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 87.1781
+offset_top = 388.095
+offset_right = 123.178
+offset_bottom = 424.095
+texture_normal = ExtResource("4")
+
+[node name="T1_L1" parent="HBox/SR/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 21.7218
+offset_top = 363.701
+offset_right = 57.7218
+offset_bottom = 399.701
+texture_normal = ExtResource("4")
+
+[node name="HA" type="MarginContainer" parent="HBox"]
+visible = false
+layout_mode = 2
+
+[node name="Map" type="TextureRect" parent="HBox/HA"]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Inhibs" type="Control" parent="HBox/HA"]
+layout_mode = 2
+
+[node name="T2_C1" parent="HBox/HA/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 350.08
+offset_top = 143.316
+offset_right = 386.08
+offset_bottom = 179.316
+
+[node name="T1_C1" parent="HBox/HA/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 122.197
+offset_top = 335.04
+offset_right = 158.197
+offset_bottom = 371.04
+texture_normal = ExtResource("4")
+
+[node name="NB" type="MarginContainer" parent="HBox"]
+visible = false
+layout_mode = 2
+
+[node name="Map" type="TextureRect" parent="HBox/NB"]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Inhibs" type="Control" parent="HBox/NB"]
+layout_mode = 2
+
+[node name="T2_R1" parent="HBox/NB/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 382.897
+offset_top = 260.767
+offset_right = 418.897
+offset_bottom = 296.767
+texture_normal = ExtResource("4")
+
+[node name="T1_R1" parent="HBox/NB/Inhibs" instance=ExtResource("3")]
+layout_mode = 0
+offset_left = 92.77
+offset_top = 261.412
+offset_right = 128.77
+offset_bottom = 297.412
+
+[node name="Options" type="VBoxContainer" parent="HBox"]
+layout_mode = 2
+
+[node name="Selected" type="VBoxContainer" parent="HBox/Options"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="Heading" type="Label" parent="HBox/Options/Selected"]
+layout_mode = 2
+text = "INHIB_SELECTOR_SELECTED"
+
+[node name="Scroll" type="ScrollContainer" parent="HBox/Options/Selected"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="VBox" type="VBoxContainer" parent="HBox/Options/Selected/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="OK" type="Button" parent="HBox/Options/Selected"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "OK"

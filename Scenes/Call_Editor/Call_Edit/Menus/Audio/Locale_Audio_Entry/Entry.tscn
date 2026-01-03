@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://c80wgshk6ypuk"]
+
+[ext_resource type="Script" uid="uid://cq03e8ona7r6h" path="res://Scenes/Call_Editor/Call_Edit/Menus/Audio/Locale_Audio_Entry/Scripts/Entry.gd" id="1_yvdg7"]
+[ext_resource type="PackedScene" uid="uid://d2lf8mjy8lsm8" path="res://Scenes/Audio_Select/Audio_Select.tscn" id="3_w870i"]
+
+[node name="Entry" type="MarginContainer"]
+offset_right = 359.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+script = ExtResource("1_yvdg7")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Use_Audio" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="Value" type="CheckButton" parent="VBox/Use_Audio"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Use_Audio"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_AUDIO_USE_AUDIO"
+
+[node name="Audio_Select" parent="VBox" instance=ExtResource("3_w870i")]
+visible = false
+layout_mode = 2
+_e_access = 1

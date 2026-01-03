@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://dqnv3qmf7vjj"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_p1sun"]
+[ext_resource type="Script" uid="uid://bvu6smsngpxf3" path="res://Scenes/Call_Editor/Call_Edit/Menus/Desc/Scripts/Desc.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://owh5e4uuw71o" path="res://Scenes/ID_Select/ID_Select.tscn" id="3"]
+
+[node name="Desc" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_p1sun")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 48
+
+[node name="Heading" type="Label" parent="VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_DESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ID_Select" parent="VBox" instance=ExtResource("3")]
+layout_mode = 2
+_e_utterance_id = 2

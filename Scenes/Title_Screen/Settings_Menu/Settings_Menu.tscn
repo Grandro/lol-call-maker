@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=3 uid="uid://gojop0iiy06p"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_gqqmu"]
+[ext_resource type="Script" uid="uid://wautckmwxpsy" path="res://Scenes/Title_Screen/Settings_Menu/Scripts/Settings_Menu.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="3"]
+
+[node name="Settings_Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_gqqmu")
+script = ExtResource("2")
+
+[node name="Background" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.588235)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Menu" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 90.0
+offset_right = 1264.0
+offset_bottom = 704.0
+theme_override_styles/panel = ExtResource("3")
+
+[node name="Heading" type="Label" parent="Menu"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 16.0
+offset_right = 1216.0
+offset_bottom = 33.0
+text = "MAIN_SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="Menu"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 78.0
+offset_right = 1216.0
+offset_bottom = 530.0
+
+[node name="HSplit" type="HSplitContainer" parent="Menu/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+collapsed = true
+
+[node name="Left" type="VBoxContainer" parent="Menu/Scroll/HSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Right" type="VBoxContainer" parent="Menu/Scroll/HSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Buttons" type="HBoxContainer" parent="Menu"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 543.0
+offset_right = 1232.0
+offset_bottom = 600.0
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Save" type="Button" parent="Menu/Buttons"]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+text = "MAIN_SETTINGS_SAVE"
+
+[node name="Cancel" type="Button" parent="Menu/Buttons"]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+text = "MAIN_SETTINGS_CANCEL"
+
+[connection signal="pressed" from="Menu/Buttons/Save" to="." method="_on_Save_pressed"]
+[connection signal="pressed" from="Menu/Buttons/Cancel" to="." method="_on_Cancel_pressed"]

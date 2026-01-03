@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://je5q2u7idcbf"]
+
+[ext_resource type="Script" uid="uid://ekskbwpw02am" path="res://Databases/Champ_Stats/Champ_Stat_Data.gd" id="1_uk2rh"]
+
+[resource]
+script = ExtResource("1_uk2rh")
+_e_loc_id = "STATS_RESOURCE_TYPE"
+_e_type = "Option"
+_e_values = ["Mana", "Gnarfury", "Bloodwell", "Energy", "None", "Shield", "Rage", "Ferocity", "Heat", "Wind"]

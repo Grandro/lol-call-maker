@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://b2ntai7x8qtwg"]
+
+[ext_resource type="PackedScene" uid="uid://dxi7qp6hntp7u" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://fun3qiyg3gs3" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Assisters/Scripts/Assisters.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bc12fh7xhsyy6" path="res://Scenes/Value_Edit/Value_Edit.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://d2ea5gswi6y5t" path="res://Scenes/Lanes_Select/Lanes_Select.tscn" id="3_t35mj"]
+
+[node name="Assisters" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Select" parent="0" index="1"]
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_ASSISTERS"
+
+[node name="Lanes" type="HBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Lanes" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Lanes" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_ASSISTERS_LANES"
+
+[node name="Value" parent="Lanes" index="2" instance=ExtResource("3_t35mj")]
+layout_mode = 2
+size_flags_horizontal = 3
+_e_show_player_count = false
+
+[node name="Names" type="HBoxContainer" parent="." index="2"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Names" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Names" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_ASSISTERS_NAMES"
+
+[node name="Value" parent="Names" index="2" instance=ExtResource("3")]
+layout_mode = 2
+size_flags_horizontal = 1
+_e_type = "Array"
+_e_children_type = "String"

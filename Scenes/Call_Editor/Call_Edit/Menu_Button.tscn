@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://h7nhqdlp3utc"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_v44ck"]
+[ext_resource type="Script" uid="uid://kqg7ombu1yi7" path="res://Scenes/Call_Editor/Call_Edit/Scripts/Menu_Button.gd" id="2_2furx"]
+
+[node name="Menu_Button" type="HBoxContainer"]
+offset_right = 152.0
+offset_bottom = 32.0
+size_flags_vertical = 3
+mouse_filter = 2
+theme = ExtResource("1_v44ck")
+theme_override_constants/separation = 12
+script = ExtResource("2_2furx")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(1, 0.843137, 0, 1)
+
+[node name="State" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 0
+expand_mode = 1
+stretch_mode = 4

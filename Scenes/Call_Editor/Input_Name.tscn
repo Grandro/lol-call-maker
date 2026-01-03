@@ -1,0 +1,63 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1dvy083gr3qm"]
+
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="1_y1dol"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_ypn17"]
+[ext_resource type="Script" uid="uid://botywnkrmwekk" path="res://Scenes/Call_Editor/Scripts/Input_Name.gd" id="2_xufqn"]
+
+[node name="Input_Name" type="PanelContainer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -127.0
+offset_right = 320.0
+offset_bottom = 127.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+theme = ExtResource("1_ypn17")
+theme_override_styles/panel = ExtResource("1_y1dol")
+script = ExtResource("2_xufqn")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 44
+alignment = 1
+
+[node name="VBox" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Heading" type="Label" parent="VBox/VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALLSETNAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="VBox/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8156863, 0.14901961, 0.14901961, 1)
+text = "CALL_EDITOR_NAME_WARNING"
+horizontal_alignment = 1
+
+[node name="Input" type="LineEdit" parent="VBox"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="HBox" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Proceed" type="Button" parent="VBox/HBox"]
+layout_mode = 2
+text = "PROCEED"
+
+[node name="Cancel" type="Button" parent="VBox/HBox"]
+layout_mode = 2
+text = "CANCEL"

@@ -1,0 +1,168 @@
+[gd_scene load_steps=5 format=3 uid="uid://di74bsq38obmv"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_7g8cf"]
+[ext_resource type="Script" uid="uid://3r34cni0sc3h" path="res://Scenes/Call_Editor/Call_Edit/Menus/Champs/Champ_Select/Scripts/Champ_Select.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://jqcuwo71yopl" path="res://Scenes/Call_Editor/Sprites/Lens.png" id="3"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="4"]
+
+[node name="Champ_Select" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_7g8cf")
+script = ExtResource("2")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 67.0
+size_flags_horizontal = 3
+theme_override_constants/separation = 32
+
+[node name="Lanes" type="HBoxContainer" parent="HBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HBox" type="HBoxContainer" parent="HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Lens" type="TextureRect" parent="HBox/HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3")
+
+[node name="Search" type="LineEdit" parent="HBox/HBox"]
+custom_minimum_size = Vector2(300, 25)
+layout_mode = 2
+size_flags_vertical = 4
+placeholder_text = "CALL_EDITOR_CALL_EDIT_CHAMPS_SEARCH"
+caret_blink = true
+
+[node name="Return" type="Button" parent="HBox"]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+text = "<---"
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 84.0
+offset_right = -16.0
+offset_bottom = -16.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Champs" type="GridContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 14
+
+[node name="Info" type="Popup" parent="."]
+transparent_bg = true
+oversampling_override = 1.0
+size = Vector2i(400, 588)
+visible = true
+transparent = true
+theme = ExtResource("1_7g8cf")
+
+[node name="Panel" type="PanelContainer" parent="Info"]
+offset_right = 384.0
+offset_bottom = 588.0
+theme_override_styles/panel = ExtResource("4")
+
+[node name="VBox" type="VBoxContainer" parent="Info/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Name" type="Label" parent="Info/Panel/VBox"]
+layout_mode = 2
+text = "Name"
+horizontal_alignment = 1
+autowrap_mode = 1
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox"]
+custom_minimum_size = Vector2(368, 145)
+layout_mode = 2
+text = "Desc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Stats" type="VBoxContainer" parent="Info/Panel/VBox"]
+layout_mode = 2
+
+[node name="Attack" type="HBoxContainer" parent="Info/Panel/VBox/Stats"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox/Stats/Attack"]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="Value" type="Label" parent="Info/Panel/VBox/Stats/Attack"]
+layout_mode = 2
+
+[node name="Defense" type="HBoxContainer" parent="Info/Panel/VBox/Stats"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox/Stats/Defense"]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="Value" type="Label" parent="Info/Panel/VBox/Stats/Defense"]
+layout_mode = 2
+
+[node name="Magic" type="HBoxContainer" parent="Info/Panel/VBox/Stats"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox/Stats/Magic"]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="Value" type="Label" parent="Info/Panel/VBox/Stats/Magic"]
+layout_mode = 2
+
+[node name="Difficulty" type="HBoxContainer" parent="Info/Panel/VBox/Stats"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox/Stats/Difficulty"]
+layout_mode = 2
+size_flags_horizontal = 5
+
+[node name="Value" type="Label" parent="Info/Panel/VBox/Stats/Difficulty"]
+layout_mode = 2
+
+[node name="Tags" type="HBoxContainer" parent="Info/Panel/VBox"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="Info/Panel/VBox/Tags"]
+layout_mode = 2
+
+[node name="Value" type="Label" parent="Info/Panel/VBox/Tags"]
+layout_mode = 2
+
+[node name="Select" type="Button" parent="Info/Panel/VBox"]
+custom_minimum_size = Vector2(133, 49)
+layout_mode = 2
+size_flags_vertical = 10
+text = "SELECT"

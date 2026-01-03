@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://dth0fmp4ht8l4"]
+
+[ext_resource type="Script" uid="uid://tdssqlmir358" path="res://Databases/Events/Event_Data.gd" id="1_1nqyo"]
+
+[resource]
+script = ExtResource("1_1nqyo")
+_e_loc_id = "CALL_EDITOR_CALL_EDIT_EVENTS_ACE"
+_e_name = "Ace"
+_e_keys = ["ID", "Time", "Acer", "Acing_Team"]

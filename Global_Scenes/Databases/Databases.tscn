@@ -1,0 +1,184 @@
+[gd_scene load_steps=80 format=3 uid="uid://c41avq0is3dt2"]
+
+[ext_resource type="Script" uid="uid://bmd7fitin1mrd" path="res://Global_Scenes/Databases/Scripts/Databases.gd" id="1_lrnv4"]
+[ext_resource type="Resource" uid="uid://dlhg8482d0swn" path="res://Databases/Champ_Stats/Ability_Haste.tres" id="2_x0ajh"]
+[ext_resource type="Resource" uid="uid://cgiabqh0grgds" path="res://Databases/Champ_Stats/Ability_Power.tres" id="3_obxvk"]
+[ext_resource type="Resource" uid="uid://c4oi40pjej358" path="res://Databases/Champ_Stats/Armor.tres" id="4_q537h"]
+[ext_resource type="Resource" uid="uid://b14h23d1t2pew" path="res://Databases/Champ_Stats/Armor_Penetration_Flat.tres" id="5_60m7e"]
+[ext_resource type="Resource" uid="uid://bdylydkdmcedw" path="res://Databases/Champ_Stats/Armor_Penetration_Percent.tres" id="6_xgi10"]
+[ext_resource type="Resource" uid="uid://dyoyd5c78bmyy" path="res://Databases/Champ_Stats/Attack_Damage.tres" id="7_vqk75"]
+[ext_resource type="Resource" uid="uid://vwjdkf23obbt" path="res://Databases/Champ_Stats/Attack_Range.tres" id="8_im56x"]
+[ext_resource type="Resource" uid="uid://cqayi8gj73kr0" path="res://Databases/Champ_Stats/Attack_Speed.tres" id="9_ty50n"]
+[ext_resource type="Resource" uid="uid://bvtpicqd7gtma" path="res://Databases/Champ_Stats/Bonus_Armor_Penetration_Percent.tres" id="10_2bgd7"]
+[ext_resource type="Resource" uid="uid://byyfuoj8jccsb" path="res://Databases/Champ_Stats/Bonus_Magic_Penetration_Percent.tres" id="11_3vldr"]
+[ext_resource type="Resource" uid="uid://cjksftocv7884" path="res://Databases/Champ_Stats/Crit_Chance.tres" id="12_5rkxl"]
+[ext_resource type="Resource" uid="uid://de6lc2jpg3hun" path="res://Databases/Champ_Stats/Crit_Damage.tres" id="13_kigtc"]
+[ext_resource type="Resource" uid="uid://cy55jolr0emnx" path="res://Databases/Champ_Stats/Current_Health.tres" id="14_25rvy"]
+[ext_resource type="Resource" uid="uid://bkfj2uwuhoaqx" path="res://Databases/Champ_Stats/Health_Regen_Rate.tres" id="15_bu0yw"]
+[ext_resource type="Resource" uid="uid://bdrhgknq4rm1m" path="res://Databases/Champ_Stats/Life_Steal.tres" id="16_073c4"]
+[ext_resource type="Resource" uid="uid://c8mftemlln8vf" path="res://Databases/Champ_Stats/Magic_Lethality.tres" id="17_k62wo"]
+[ext_resource type="Resource" uid="uid://cm8r2kij0qifh" path="res://Databases/Champ_Stats/Magic_Penetration_Flat.tres" id="18_354oi"]
+[ext_resource type="Resource" uid="uid://c001f0y5aqmx7" path="res://Databases/Champ_Stats/Magic_Penetration_Percent.tres" id="19_s5c71"]
+[ext_resource type="Resource" uid="uid://dueqxll8n8c7t" path="res://Databases/Champ_Stats/Magic_Resist.tres" id="20_msb4o"]
+[ext_resource type="Resource" uid="uid://77on601sanqw" path="res://Databases/Champ_Stats/Max_Health.tres" id="21_k71cf"]
+[ext_resource type="Resource" uid="uid://dty2abwlcyuw4" path="res://Databases/Champ_Stats/Move_Speed.tres" id="22_11nsj"]
+[ext_resource type="Resource" uid="uid://obk4i5pmbieo" path="res://Databases/Champ_Stats/Physical_Lethality.tres" id="23_v0vr7"]
+[ext_resource type="Resource" uid="uid://iaqlsc0o8y36" path="res://Databases/Champ_Stats/Resource_Max.tres" id="24_rlrv1"]
+[ext_resource type="Resource" uid="uid://cpm20ge10xouf" path="res://Databases/Champ_Stats/Resource_Regen_Rate.tres" id="25_ji5hd"]
+[ext_resource type="Resource" uid="uid://je5q2u7idcbf" path="res://Databases/Champ_Stats/Resource_Type.tres" id="26_ej0l5"]
+[ext_resource type="Resource" uid="uid://dvtbba6fjyfic" path="res://Databases/Champ_Stats/Resource_Value.tres" id="27_xeyik"]
+[ext_resource type="Resource" uid="uid://864jlhs0h0m" path="res://Databases/Champ_Stats/Spell_Vamp.tres" id="28_wftff"]
+[ext_resource type="Resource" uid="uid://dkssm5n2fsjva" path="res://Databases/Champ_Stats/Tenacity.tres" id="29_dswcq"]
+[ext_resource type="Resource" uid="uid://dth0fmp4ht8l4" path="res://Databases/Events/Ace.tres" id="30_354oi"]
+[ext_resource type="Resource" uid="uid://b7h0rkx02b4et" path="res://Databases/Events/Baron_Kill.tres" id="31_s5c71"]
+[ext_resource type="Resource" uid="uid://le0161ljhfxr" path="res://Databases/Events/Champ_Kill.tres" id="32_msb4o"]
+[ext_resource type="Resource" uid="uid://bksam15vinnlm" path="res://Databases/Events/Dragon_Kill.tres" id="33_k71cf"]
+[ext_resource type="Resource" uid="uid://bwnk7ytbk7jgu" path="res://Databases/Events/First_Blood.tres" id="34_11nsj"]
+[ext_resource type="Resource" uid="uid://bp4xqnhhrvhvk" path="res://Databases/Events/First_Brick.tres" id="35_v0vr7"]
+[ext_resource type="Resource" uid="uid://dtod0sl6hfkfy" path="res://Databases/Events/Game_End.tres" id="36_rlrv1"]
+[ext_resource type="Resource" uid="uid://cdrb5q55whufn" path="res://Databases/Events/Game_Start.tres" id="37_ji5hd"]
+[ext_resource type="Resource" uid="uid://rfpc1y37d63s" path="res://Databases/Events/Herald_Kill.tres" id="38_ej0l5"]
+[ext_resource type="Resource" uid="uid://dtwwoskty35la" path="res://Databases/Events/Inhib_Kill.tres" id="39_xeyik"]
+[ext_resource type="Resource" uid="uid://bguutll1j38sd" path="res://Databases/Events/Inhib_Respawned.tres" id="40_wftff"]
+[ext_resource type="Resource" uid="uid://djwg5ocyafsjr" path="res://Databases/Events/Inhib_Respawning_Soon.tres" id="41_dswcq"]
+[ext_resource type="Resource" uid="uid://bj4enx31rhgrg" path="res://Databases/Events/Minions_Spawn.tres" id="42_3y3n8"]
+[ext_resource type="Resource" uid="uid://b7ehb4bx6nxy6" path="res://Databases/Events/Multikill.tres" id="43_q8mr6"]
+[ext_resource type="Resource" uid="uid://cww33wtr22ucr" path="res://Databases/Events/Turret_Kill.tres" id="44_0ajpb"]
+[ext_resource type="Resource" uid="uid://bcknk1y555cwh" path="res://Databases/HTTP_Requests/Champ_Data.tres" id="45_lakrt"]
+[ext_resource type="Resource" uid="uid://b6000mooqxsng" path="res://Databases/HTTP_Requests/Champ_Icon.tres" id="46_iie1m"]
+[ext_resource type="Resource" uid="uid://dlgj545e2l3ws" path="res://Databases/HTTP_Requests/Curr_Summoner.tres" id="47_pe0u8"]
+[ext_resource type="Resource" uid="uid://cg6j42tvji30u" path="res://Databases/HTTP_Requests/DDragon_Version.tres" id="48_sp7sc"]
+[ext_resource type="Resource" uid="uid://evhdkvinljm6" path="res://Databases/HTTP_Requests/Gameflow_Session.tres" id="49_wf2tw"]
+[ext_resource type="Resource" uid="uid://bj5lm36dok5n7" path="res://Databases/HTTP_Requests/Ingame_All.tres" id="50_w80vf"]
+[ext_resource type="Resource" uid="uid://b7huak014xeck" path="res://Databases/HTTP_Requests/Is_Logged_In.tres" id="51_yqylb"]
+[ext_resource type="Resource" uid="uid://d2dunniejr138" path="res://Databases/HTTP_Requests/Item_Data.tres" id="52_xbyq2"]
+[ext_resource type="Resource" uid="uid://des3y2qryacpf" path="res://Databases/HTTP_Requests/Item_Icon.tres" id="53_fwnwp"]
+[ext_resource type="Resource" uid="uid://da4tptivb1q11" path="res://Databases/HTTP_Requests/Lobby.tres" id="54_3wvku"]
+[ext_resource type="Resource" uid="uid://6j0lduh3toc6" path="res://Databases/HTTP_Requests/Map_Background.tres" id="55_qiemo"]
+[ext_resource type="Resource" uid="uid://b4g2ivtek2txj" path="res://Databases/HTTP_Requests/Perk_Runes_Icon.tres" id="56_fw5yv"]
+[ext_resource type="Resource" uid="uid://cji5n0x4icfnc" path="res://Databases/HTTP_Requests/Perk_Statmods_Icon.tres" id="57_ks8jo"]
+[ext_resource type="Resource" uid="uid://dy03vo5cih3fw" path="res://Databases/HTTP_Requests/Pos_Icon.tres" id="58_3lxrc"]
+[ext_resource type="Resource" uid="uid://dqclge8xy3job" path="res://Databases/HTTP_Requests/Profile_Icon.tres" id="59_55u2i"]
+[ext_resource type="Resource" uid="uid://4sfjlsmeaed0" path="res://Databases/HTTP_Requests/Region_Locale.tres" id="60_6go7o"]
+[ext_resource type="Resource" uid="uid://c2y87xgox0f7x" path="res://Databases/HTTP_Requests/Runes_Data.tres" id="61_kw3m8"]
+[ext_resource type="Resource" uid="uid://dgciyrdnqhyvu" path="res://Databases/HTTP_Requests/Summ_Spell_Data.tres" id="62_l6c3l"]
+[ext_resource type="Resource" uid="uid://uhqmat7exxyp" path="res://Databases/HTTP_Requests/Summ_Spell_Icon.tres" id="63_f471a"]
+[ext_resource type="Resource" uid="uid://tpnve0aymcke" path="res://Databases/HTTP_Requests/League_Locales.tres" id="64_kw3m8"]
+[ext_resource type="Resource" uid="uid://cvgft6db4kfk8" path="res://Databases/Lanes/Bottom.tres" id="64_xbyq2"]
+[ext_resource type="Resource" uid="uid://f77qwkv3mlms" path="res://Databases/Lanes/Fill.tres" id="65_fwnwp"]
+[ext_resource type="Resource" uid="uid://b8ffxh4q1qkx0" path="res://Databases/Lanes/Jungle.tres" id="66_3wvku"]
+[ext_resource type="Resource" uid="uid://igrx64ux2lpy" path="res://Databases/Lanes/Lane.tres" id="67_qiemo"]
+[ext_resource type="Resource" uid="uid://b6ji3581j1xy0" path="res://Databases/Lanes/Middle.tres" id="68_fw5yv"]
+[ext_resource type="Resource" uid="uid://dar83gwqxcalf" path="res://Databases/Lanes/Top.tres" id="69_ks8jo"]
+[ext_resource type="Resource" uid="uid://cvyrtlw06kkl2" path="res://Databases/Lanes/Utility.tres" id="70_3lxrc"]
+[ext_resource type="Resource" uid="uid://cvtbbyonvbhng" path="res://Databases/Maps/11/11.tres" id="71_qiemo"]
+[ext_resource type="Resource" uid="uid://nddkuyvny65t" path="res://Databases/Maps/12/12.tres" id="72_fw5yv"]
+[ext_resource type="Resource" uid="uid://dynk1oymcs5sh" path="res://Databases/Maps/21/21.tres" id="73_ks8jo"]
+[ext_resource type="Resource" uid="uid://bcfhlm6yqqbfl" path="res://Databases/WebSocket_Conns/All.tres" id="74_55u2i"]
+[ext_resource type="Resource" uid="uid://bn0plaibmdroi" path="res://Databases/WebSocket_Conns/Champ_Select_Session.tres" id="75_6go7o"]
+[ext_resource type="Resource" uid="uid://ds8gcl7b45v8b" path="res://Databases/WebSocket_Conns/Curr_Summoner.tres" id="76_kw3m8"]
+[ext_resource type="Resource" uid="uid://bxqx50u77wpkk" path="res://Databases/WebSocket_Conns/Gameflow_Session.tres" id="77_l6c3l"]
+[ext_resource type="Resource" uid="uid://cv52oj4aditrm" path="res://Databases/WebSocket_Conns/Lobby.tres" id="78_6go7o"]
+
+[node name="Databases" type="Node"]
+script = ExtResource("1_lrnv4")
+_e_data = Dictionary[String, Dictionary]({
+"Champ_Stats": {
+"Ability_Haste": ExtResource("2_x0ajh"),
+"Ability_Power": ExtResource("3_obxvk"),
+"Armor": ExtResource("4_q537h"),
+"Armor_Penetration_Flat": ExtResource("5_60m7e"),
+"Armor_Penetration_Percent": ExtResource("6_xgi10"),
+"Attack_Damage": ExtResource("7_vqk75"),
+"Attack_Range": ExtResource("8_im56x"),
+"Attack_Speed": ExtResource("9_ty50n"),
+"Bonus_Armor_Penetration_Percent": ExtResource("10_2bgd7"),
+"Bonus_Magic_Penetration_Percent": ExtResource("11_3vldr"),
+"Crit_Chance": ExtResource("12_5rkxl"),
+"Crit_Damage": ExtResource("13_kigtc"),
+"Current_Health": ExtResource("14_25rvy"),
+"Health_Regen_Rate": ExtResource("15_bu0yw"),
+"Life_Steal": ExtResource("16_073c4"),
+"Magic_Lethality": ExtResource("17_k62wo"),
+"Magic_Penetration_Flat": ExtResource("18_354oi"),
+"Magic_Penetration_Percent": ExtResource("19_s5c71"),
+"Magic_Resist": ExtResource("20_msb4o"),
+"Max_Health": ExtResource("21_k71cf"),
+"Move_Speed": ExtResource("22_11nsj"),
+"Physical_Lethality": ExtResource("23_v0vr7"),
+"Resource_Max": ExtResource("24_rlrv1"),
+"Resource_Regen_Rate": ExtResource("25_ji5hd"),
+"Resource_Type": ExtResource("26_ej0l5"),
+"Resource_Value": ExtResource("27_xeyik"),
+"Spell_Vamp": ExtResource("28_wftff"),
+"Tenacity": ExtResource("29_dswcq")
+},
+"Events": {
+"Ace": ExtResource("30_354oi"),
+"Baron_Kill": ExtResource("31_s5c71"),
+"Champ_Kill": ExtResource("32_msb4o"),
+"Dragon_Kill": ExtResource("33_k71cf"),
+"First_Blood": ExtResource("34_11nsj"),
+"First_Brick": ExtResource("35_v0vr7"),
+"Game_End": ExtResource("36_rlrv1"),
+"Game_Start": ExtResource("37_ji5hd"),
+"Herald_Kill": ExtResource("38_ej0l5"),
+"Inhib_Kill": ExtResource("39_xeyik"),
+"Inhib_Respawned": ExtResource("40_wftff"),
+"Inhib_Respawning_Soon": ExtResource("41_dswcq"),
+"Minions_Spawn": ExtResource("42_3y3n8"),
+"Multikill": ExtResource("43_q8mr6"),
+"Turret_Kill": ExtResource("44_0ajpb")
+},
+"HTTP_Requests": {
+"Champ_Data": ExtResource("45_lakrt"),
+"Champ_Icon": ExtResource("46_iie1m"),
+"Curr_Summoner": ExtResource("47_pe0u8"),
+"DDragon_Version": ExtResource("48_sp7sc"),
+"Gameflow_Session": ExtResource("49_wf2tw"),
+"Ingame_All": ExtResource("50_w80vf"),
+"Is_Logged_In": ExtResource("51_yqylb"),
+"Item_Data": ExtResource("52_xbyq2"),
+"Item_Icon": ExtResource("53_fwnwp"),
+"League_Locales": ExtResource("64_kw3m8"),
+"Lobby": ExtResource("54_3wvku"),
+"Map_Background": ExtResource("55_qiemo"),
+"Perk_Runes_Icon": ExtResource("56_fw5yv"),
+"Perk_Statmods_Icon": ExtResource("57_ks8jo"),
+"Pos_Icon": ExtResource("58_3lxrc"),
+"Profile_Icon": ExtResource("59_55u2i"),
+"Region_Locale": ExtResource("60_6go7o"),
+"Runes_Data": ExtResource("61_kw3m8"),
+"Summ_Spell_Data": ExtResource("62_l6c3l"),
+"Summ_Spell_Icon": ExtResource("63_f471a")
+},
+"Lanes": {
+"Bottom": ExtResource("64_xbyq2"),
+"Fill": ExtResource("65_fwnwp"),
+"Jungle": ExtResource("66_3wvku"),
+"Lane": ExtResource("67_qiemo"),
+"Middle": ExtResource("68_fw5yv"),
+"Top": ExtResource("69_ks8jo"),
+"Utility": ExtResource("70_3lxrc")
+},
+"Maps": {
+"11": ExtResource("71_qiemo"),
+"12": ExtResource("72_fw5yv"),
+"21": ExtResource("73_ks8jo")
+},
+"Positions": {
+"": "LANE",
+"BOTTOM": "Bottom",
+"JUNGLE": "Jungle",
+"MIDDLE": "Middle",
+"TOP": "Top",
+"UTILITY": "Utility"
+},
+"WebSocket_Conns": {
+"All": ExtResource("74_55u2i"),
+"Champ_Select_Session": ExtResource("75_6go7o"),
+"Curr_Summoner": ExtResource("76_kw3m8"),
+"Gameflow_Session": ExtResource("77_l6c3l"),
+"Lobby": ExtResource("78_6go7o")
+}
+})

@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://de8ned7e2gqxi"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_uyw4n"]
+[ext_resource type="Script" uid="uid://dr0lrl0adr36u" path="res://Scenes/Call_Editor/Settings/Menus/Calls/Scripts/Menu_Calls.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="3"]
+
+[node name="Menu_Calls" type="PanelContainer"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -547.0
+offset_right = 547.0
+offset_bottom = 720.0
+theme = ExtResource("1_uyw4n")
+theme_override_styles/panel = ExtResource("3")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 32
+
+[node name="Return" type="Button" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "<---"
+
+[node name="Options" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="Sort_By" type="HBoxContainer" parent="VBox/Options"]
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="VBox/Options/Sort_By"]
+layout_mode = 2
+text = "SORT_BY"
+
+[node name="Options" type="OptionButton" parent="VBox/Options/Sort_By"]
+layout_mode = 2
+
+[node name="Scroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Entries" type="VBoxContainer" parent="VBox/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Add" type="Button" parent="VBox/Scroll/VBox"]
+custom_minimum_size = Vector2(44, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "+"

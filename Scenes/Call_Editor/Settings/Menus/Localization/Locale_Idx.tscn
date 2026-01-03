@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://yhcer45joxnn"]
+
+[ext_resource type="Script" uid="uid://cnxpiyrmjr14f" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Scripts/Locale_Idx.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_0u4ib"]
+
+[node name="Locale_Idx" type="Button"]
+offset_right = 12.0
+offset_bottom = 20.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_0u4ib")
+script = ExtResource("1")

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://dyoyd5c78bmyy"]
+
+[ext_resource type="Script" uid="uid://ekskbwpw02am" path="res://Databases/Champ_Stats/Champ_Stat_Data.gd" id="1_5mqdq"]
+
+[resource]
+script = ExtResource("1_5mqdq")
+_e_loc_id = "STATS_ATTACK_DAMAGE"

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://blyjakl2lxkv8"]
+
+[ext_resource type="Script" uid="uid://btfk00pt0hamy" path="res://Scenes/Call_Editor/Entry/Scripts/Entry.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_n1woy"]
+
+[node name="Entry" type="TextureButton"]
+custom_minimum_size = Vector2(60, 60)
+offset_right = 60.0
+offset_bottom = 60.0
+size_flags_vertical = 4
+theme = ExtResource("1_n1woy")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("1")

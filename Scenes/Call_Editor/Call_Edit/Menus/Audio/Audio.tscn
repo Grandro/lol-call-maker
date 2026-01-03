@@ -1,0 +1,46 @@
+[gd_scene load_steps=4 format=3 uid="uid://d4dwhfpepuerq"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_ib605"]
+[ext_resource type="Script" uid="uid://dbn6nq708xmr2" path="res://Scenes/Call_Editor/Call_Edit/Menus/Audio/Scripts/Audio.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://l6b42mhk7pv1" path="res://Scenes/Call_Editor/Call_Edit/Menus/Audio/Locale_Audio_Entry/Locale_Audio_Entry.tscn" id="3_rsx20"]
+
+[node name="Audio" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ib605")
+script = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 48
+
+[node name="Heading" type="Label" parent="VBox"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_AUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 48
+
+[node name="Start" parent="VBox/Scroll/VBox" instance=ExtResource("3_rsx20")]
+layout_mode = 2
+_e_heading_loc_id = "CALL_EDITOR_CALL_EDIT_AUDIO_START_HEADING"
+
+[node name="End" parent="VBox/Scroll/VBox" instance=ExtResource("3_rsx20")]
+layout_mode = 2
+_e_heading_loc_id = "CALL_EDITOR_CALL_EDIT_AUDIO_END_HEADING"

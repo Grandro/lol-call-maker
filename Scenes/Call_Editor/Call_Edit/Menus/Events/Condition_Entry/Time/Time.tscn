@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://c4nh3qegyoose"]
+
+[ext_resource type="PackedScene" uid="uid://dxi7qp6hntp7u" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b5ht0thyktq8q" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Time/Scripts/Time.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://yfhxwykebs04" path="res://Scenes/Min_Max_Time_Input/Min_Max_Time_Input.tscn" id="3"]
+
+[node name="Time" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Select" parent="0" index="1"]
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_EVENT_TIME"
+
+[node name="1" type="VBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Occur" parent="1" index="0" instance=ExtResource("3")]
+layout_mode = 2
+_e_min_desc_loc_id = "CALL_EDITOR_CALL_EDIT_EVENTS_OCCUR_START"
+_e_max_desc_loc_id = "CALL_EDITOR_CALL_EDIT_EVENTS_OCCUR_END"
+
+[node name="Passed" parent="1" index="1" instance=ExtResource("3")]
+layout_mode = 2

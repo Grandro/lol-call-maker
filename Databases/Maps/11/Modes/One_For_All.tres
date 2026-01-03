@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MapModeData" load_steps=2 format=3 uid="uid://bodgk5nl0rixi"]
+
+[ext_resource type="Script" uid="uid://bqy45vmu3tdb5" path="res://Databases/Maps/Mode_Data.gd" id="1_gwtuj"]
+
+[resource]
+script = ExtResource("1_gwtuj")
+_e_allowed_lanes = Dictionary[String, int]({
+"Bottom": 1,
+"Jungle": 1,
+"Middle": 1,
+"Top": 1,
+"Utility": 1
+})
+_e_file_name = "srbackground"

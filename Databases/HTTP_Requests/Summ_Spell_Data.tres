@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://dgciyrdnqhyvu"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_g2epl"]
+
+[resource]
+script = ExtResource("1_g2epl")
+_e_url = "https://ddragon.leagueoflegends.com/cdn/%s/data/%s/summoner.json"
+_e_save_to_file = true
+_e_use_ddragon_version = true

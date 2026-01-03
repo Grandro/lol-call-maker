@@ -1,0 +1,134 @@
+{
+	{
+	  "EventID": 0,
+	  "EventName": "GameStart",
+	  "EventTime": 0.00000000000000000
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "MinionsSpawning",
+	  "EventTime": 0.00000000000000000
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "FirstBlood",
+	  "EventTime": 0.00000000000000000,
+	  "Recipient": "Player 1"
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "FirstBrick",
+	  "EventTime": 0.00000000000000000,
+	  "KillerName": "Player 1"
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "TurretKilled",
+	  "EventTime": 0.00000000000000000,
+	  "TurretKilled": String of turret specification (Look discord pins in channel ingame-api),
+	  "KillerName": "Player 1",
+	  "Assisters": [
+        "Player 2"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "InhibKilled",
+	  "EventTime": 0.00000000000000000,
+	  "InhibKilled": String of inhibitor specification (Look discord pins in channel ingame-api),
+	  "KillerName": "Player 1",
+	  "Assisters": [
+        "Player 2"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "DragonKill",
+	  "EventTime": 0.00000000000000000,
+	  "DragonType": "Air", "Earth", "Fire", "Water", "Elder",
+	  "Stolen": "True", "False",
+	  "KillerName": "Player 1",
+	  "Assisters": [
+        "Player 2"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "HeraldKill",
+	  "EventTime": 0.00000000000000000,
+	  "Stolen": "True", "False",
+	  "KillerName": "Player 1",
+	  "Assisters": [
+        "Player 2"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "BaronKill",
+	  "EventTime": 0.00000000000000000,
+	  "Stolen": "True", "False",
+	  "KillerName": "Player 1",
+	  "Assisters": [
+        "Player 2"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "ChampionKill",
+	  "EventTime": 0.00000000000000000,
+	  "VictimName": "Player 1",
+	  "KillerName": "Player 2",
+	  "Assisters": [
+        "Player 3"
+	  ]
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "Multikill",
+	  "EventTime": 0.00000000000000000,
+	  "KillerName": "Player 1",
+	  "KillStreak": 2-6
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "Ace",
+	  "EventTime": 0.00000000000000000,
+	  "Acer": "Player 1",
+	  "AcingTeam": "ORDER", "CHAOS"
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "InhibRespawningSoon",
+	  "EventTime": 0.00000000000000000,
+	  "InhibRespawningSoon": String of inhibitor specification (Look discord pins in channel ingame-api)
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "InhibRespawned",
+	  "EventTime": 0.00000000000000000,
+	  "InhibRespawned": String of inhibitor specification (Look discord pins in channel ingame-api)
+	},
+	{
+	  "EventID": 0,
+	  "EventName": "GameEnd",
+	  "EventTime": 0.00000000000000000,
+	  "Result": "Win", "Lose"
+	},
+	{
+		"Assisters": [],
+		"EventID": 16,
+		"EventName": "AtakhanKill",
+		"EventTime": 1504.6680908203126,
+		"KillerName": "Ecoknight",
+		"Stolen": "False"
+	},
+	{
+		"Assisters": [],
+		"EventID": 8,
+		"EventName": "HordeKill",
+		"EventTime": 865.4417114257813,
+		"KillerName": "Ecoknight",
+		"Stolen": "False"
+		THIS EVENT HAPPENS FOR EVERY GRUB
+	}
+}	

@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://dbsvxroil25c1"]
+
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_2pwfk"]
+[ext_resource type="Script" uid="uid://ibnaummj0qaf" path="res://Scenes/Lanes_Select/Scripts/Lane_Entry.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="4"]
+
+[node name="Lane_Entry" type="PanelContainer"]
+offset_right = 400.0
+offset_bottom = 100.0
+theme = ExtResource("1_2pwfk")
+theme_override_styles/panel = ExtResource("1")
+script = ExtResource("2")
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="VBox" type="VBoxContainer" parent="HBox"]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="HBox/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Icon" type="TextureRect" parent="HBox/VBox"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Player_Count" type="VBoxContainer" parent="HBox"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="HBox/Player_Count"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_LANES_PLAYER_COUNT"
+
+[node name="Value" type="SpinBox" parent="HBox/Player_Count"]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = 1.0
+max_value = 1.0
+value = 1.0
+
+[node name="Delete" type="TextureButton" parent="HBox"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("3")
+texture_hover = ExtResource("4")
+stretch_mode = 5

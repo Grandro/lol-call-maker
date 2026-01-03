@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://csk201uyj1yw5"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_xnbu7"]
+
+[node name="Lane_Entry" type="TextureButton"]
+custom_minimum_size = Vector2(51, 51)
+offset_right = 51.0
+offset_bottom = 51.0
+size_flags_horizontal = 5
+size_flags_vertical = 5
+theme = ExtResource("1_xnbu7")
+ignore_texture_size = true
+stretch_mode = 5

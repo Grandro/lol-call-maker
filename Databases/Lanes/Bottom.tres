@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="LaneData" load_steps=2 format=3 uid="uid://cvgft6db4kfk8"]
+
+[ext_resource type="Script" uid="uid://dol45iub4v4ti" path="res://Databases/Lanes/Lane_Data.gd" id="1_y0hk4"]
+
+[resource]
+script = ExtResource("1_y0hk4")
+_e_name = "bottom"
+_e_tags = Array[String](["Marksman", "Mage"])

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://r1x4o12h2ie3"]
+
+[ext_resource type="Script" uid="uid://b7bqlfbuptx25" path="res://Scenes/Locale_Select/Scripts/Locale_Select.gd" id="1_xqbhe"]
+[ext_resource type="Texture2D" uid="uid://bfb65gs57xqf8" path="res://Global_Resources/Sprites/Revert.png" id="2_ovv5n"]
+
+[node name="Locale_Select" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_xqbhe")
+
+[node name="Options" type="OptionButton" parent="."]
+layout_mode = 2
+
+[node name="Revert" type="TextureButton" parent="."]
+layout_mode = 2
+texture_normal = ExtResource("2_ovv5n")
+stretch_mode = 5

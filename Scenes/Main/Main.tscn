@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3 uid="uid://t28lsenxrxfc"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_aw1lf"]
+[ext_resource type="Script" uid="uid://c5qqj1r27jtky" path="res://Scenes/Main/Scripts/Main.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://dl0p4udoi2llj" path="res://Scenes/Main/Register_Summoner/Register_Summoner.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bjk515gp0wiw4" path="res://Scenes/Main/Server_Conn/Server_Conn.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://d3wf7pqpmsxm6" path="res://Scenes/Main/Lobby/Lobby.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cwt7t4pnk5rg8" path="res://Scenes/Main/Game/Game.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://Scenes/Main/Peers/Peers.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://c0sjmdjgjmx14" path="res://Scenes/Main/Lobby/Settings/Settings.tscn" id="7_5s61s"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_aw1lf")
+script = ExtResource("2")
+
+[node name="Server_Conn" parent="." instance=ExtResource("4")]
+visible = false
+layout_mode = 1
+
+[node name="Register_Summoner" parent="." instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+
+[node name="Lobby" parent="." instance=ExtResource("5")]
+visible = false
+layout_mode = 1
+
+[node name="Game" parent="." instance=ExtResource("6")]
+visible = false
+layout_mode = 1
+
+[node name="Settings" parent="." instance=ExtResource("7_5s61s")]
+visible = false
+layout_mode = 1
+
+[node name="Return" type="Button" parent="."]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 158.0
+offset_bottom = 30.0
+text = "TITLESCREEN_RETURN"
+
+[node name="Peers" parent="." instance=ExtResource("7")]

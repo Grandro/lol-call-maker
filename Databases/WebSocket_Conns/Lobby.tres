@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="WebsocketConnData" load_steps=2 format=3 uid="uid://cv52oj4aditrm"]
+
+[ext_resource type="Script" uid="uid://c102dny1cq0uo" path="res://Databases/WebSocket_Conns/WebSocket_Conn_Data.gd" id="1_1yhut"]
+
+[resource]
+script = ExtResource("1_1yhut")
+_e_url = "OnJsonApiEvent_lol-lobby_v2_lobby"

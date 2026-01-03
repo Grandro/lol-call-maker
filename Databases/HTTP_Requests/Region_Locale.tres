@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://4sfjlsmeaed0"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_3010c"]
+
+[resource]
+script = ExtResource("1_3010c")
+_e_url = "https://127.0.0.1:%s/riotclient/get_region_locale"
+_e_use_league_port = true
+_e_tls_unsafe = true

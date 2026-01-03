@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://s0uiw5e0mqt7"]
+
+[ext_resource type="Script" uid="uid://cncipjohrdnll" path="res://Scenes/Main/Game/Scripts/Call_Entry.gd" id="1"]
+
+[node name="Call_Entry" type="Node"]
+script = ExtResource("1")
+
+[node name="Start_Audio" type="AudioStreamPlayer" parent="."]
+
+[node name="End_Audio" type="AudioStreamPlayer" parent="."]
+
+[node name="Duration" type="Timer" parent="."]

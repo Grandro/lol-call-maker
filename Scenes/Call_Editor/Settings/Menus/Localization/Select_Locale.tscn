@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3 uid="uid://cgi4cffk8dei6"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_1vgev"]
+[ext_resource type="Script" uid="uid://cmt43qswegnah" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Scripts/Select_Locale.gd" id="1_tf1gj"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="2_1vgev"]
+
+[node name="Select_Locale" type="Popup"]
+transparent_bg = true
+oversampling_override = 1.0
+visible = true
+transparent = true
+theme = ExtResource("1_1vgev")
+script = ExtResource("1_tf1gj")
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("2_1vgev")
+
+[node name="Scroll" type="ScrollContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 32
+
+[node name="Heading" type="Label" parent="Panel/Scroll/VBox"]
+layout_mode = 2
+text = "SELECT_LOCALE"
+horizontal_alignment = 1
+
+[node name="Locales" type="VBoxContainer" parent="Panel/Scroll/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8

@@ -1,0 +1,6 @@
+Hitting a champion with 3 <b>separate</b> attacks or abilities in 3s deals 
+bonus <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>
+adaptive damage</lol-uikit-tooltipped-keyword>.
+
+Hitting a champion with 3 separate attacks or abilities in 3s deals bonus
+adaptive damage

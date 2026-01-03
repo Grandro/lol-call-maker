@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://dtod0sl6hfkfy"]
+
+[ext_resource type="Script" uid="uid://tdssqlmir358" path="res://Databases/Events/Event_Data.gd" id="1_ley5a"]
+
+[resource]
+script = ExtResource("1_ley5a")
+_e_loc_id = "CALL_EDITOR_CALL_EDIT_EVENTS_GAME_END"
+_e_name = "GameEnd"
+_e_keys = ["ID", "Time", "Game_Result"]

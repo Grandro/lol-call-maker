@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://iado75hqyivo"]
+
+[ext_resource type="Texture2D" uid="uid://hdihbdbogry5" path="res://Scenes/Call_Editor/Sprites/Delete_Normal.png" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_plkgd"]
+[ext_resource type="Texture2D" uid="uid://cfppojxt5doob" path="res://Scenes/Call_Editor/Sprites/Delete_Hover.png" id="2"]
+[ext_resource type="Script" uid="uid://xumtik876dxr" path="res://Scenes/Call_Editor/Settings/Menus/Localization/Scripts/Delete_Button.gd" id="3"]
+
+[node name="Delete_Button" type="TextureButton"]
+custom_minimum_size = Vector2(32, 32)
+offset_right = 24.0
+offset_bottom = 24.0
+theme = ExtResource("1_plkgd")
+texture_normal = ExtResource("1")
+texture_hover = ExtResource("2")
+stretch_mode = 5
+script = ExtResource("3")

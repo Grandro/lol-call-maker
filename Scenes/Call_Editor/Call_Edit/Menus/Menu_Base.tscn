@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://carovqb01ywob"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_2yxnp"]
+[ext_resource type="Script" uid="uid://1hpxsn2lmguf" path="res://Scenes/Call_Editor/Call_Edit/Menus/Scripts/Menu_Base.gd" id="1_5h1jx"]
+
+[node name="Menu_Base" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_2yxnp")
+script = ExtResource("1_5h1jx")

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HttpRequestData" load_steps=2 format=3 uid="uid://cg6j42tvji30u"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_tib3p"]
+
+[resource]
+script = ExtResource("1_tib3p")
+_e_url = "https://ddragon.leagueoflegends.com/api/versions.json"

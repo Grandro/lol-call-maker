@@ -1,0 +1,54 @@
+[gd_scene load_steps=3 format=3 uid="uid://dnr4ywpatyfmo"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://c0akvhygdcfvv" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/ID/Scripts/ID.gd" id="2"]
+
+[node name="ID" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="0" parent="." index="0"]
+layout_mode = 2
+
+[node name="Active" parent="0" index="0"]
+layout_mode = 2
+
+[node name="Select" parent="0" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_EVENT_ID"
+
+[node name="1" type="VBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Min" type="HBoxContainer" parent="1" index="0"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="1/Min" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="1/Min" index="1"]
+layout_mode = 2
+text = "MIN_VALUE"
+
+[node name="Value" type="SpinBox" parent="1/Min" index="2"]
+layout_mode = 2
+size_flags_vertical = 4
+allow_greater = true
+
+[node name="Max" type="HBoxContainer" parent="1" index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="1/Max" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="1/Max" index="1"]
+layout_mode = 2
+text = "MAX_VALUE"
+
+[node name="Value" type="SpinBox" parent="1/Max" index="2"]
+layout_mode = 2
+allow_greater = true

@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhr7nxkjy4lo4"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Key_Entry_Base.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bn1gwk21byptk" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Dragon/Scripts/Dragon.gd" id="2"]
+
+[node name="Dragon" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="0" parent="." index="0"]
+layout_mode = 2
+
+[node name="Active" parent="0" index="0"]
+layout_mode = 2
+
+[node name="Select" parent="0" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_DRAGON"
+
+[node name="Type" type="HBoxContainer" parent="." index="1"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Active" type="CheckBox" parent="Type" index="0"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Desc" type="Label" parent="Type" index="1"]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_EVENTS_DRAGON_TYPE"
+
+[node name="Options" type="OptionButton" parent="Type" index="2"]
+layout_mode = 2

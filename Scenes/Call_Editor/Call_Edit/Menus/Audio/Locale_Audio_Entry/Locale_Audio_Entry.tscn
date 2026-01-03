@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://l6b42mhk7pv1"]
+
+[ext_resource type="Script" uid="uid://c0lfs7jhwvcrw" path="res://Scenes/Call_Editor/Call_Edit/Menus/Audio/Locale_Audio_Entry/Scripts/Locale_Audio_Entry.gd" id="1_qggbq"]
+[ext_resource type="PackedScene" uid="uid://owh5e4uuw71o" path="res://Scenes/ID_Select/ID_Select.tscn" id="2_uinxd"]
+
+[node name="Locale_Audio_Entry" type="VBoxContainer"]
+offset_right = 382.0
+offset_bottom = 222.0
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+script = ExtResource("1_qggbq")
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 2
+text = "CALL_EDITOR_CALL_EDIT_AUDIO_START_HEADING"
+
+[node name="ID_Select" parent="." instance=ExtResource("2_uinxd")]
+layout_mode = 2
+
+[node name="Entries" type="TabContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3

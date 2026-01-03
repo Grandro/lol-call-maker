@@ -1,0 +1,15 @@
+GameStart - Game just started
+MinionsSpawning - Minions just spawned
+# FirstBlood - First champion slain
+FirstBrick - First turret destroyed
+TurretKilled - Turret destroyed
+InhibKilled - Inhibitor destroyed
+DragonKill - Dragon was slain (Elder, Earth, Air, Water, Fire)
+HeraldKill - Rift Herald was slain
+BaronKill - Baron was slain
+ChampionKill - Champion was slain
+Multikill - n Champions were slain (1 < n < 6)
+Ace - Every champion of a team was slain
+# InhibRespawningSoon - An inhib will respawn soon (~ 15 seconds?)
+# InhibRespawned - An inhib just respawned
+# GameEnd - The game has just ended

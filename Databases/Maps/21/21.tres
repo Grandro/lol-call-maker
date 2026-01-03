@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MapData" load_steps=4 format=3 uid="uid://dynk1oymcs5sh"]
+
+[ext_resource type="Script" uid="uid://bqy45vmu3tdb5" path="res://Databases/Maps/Mode_Data.gd" id="1_bi2op"]
+[ext_resource type="Resource" uid="uid://cpqw05q3twr8g" path="res://Databases/Maps/21/Modes/Nexus_Blitz.tres" id="2_mtgc7"]
+[ext_resource type="Script" uid="uid://d2rdnfcyxvtfn" path="res://Databases/Maps/Map_Data.gd" id="4_mi38i"]
+
+[resource]
+script = ExtResource("4_mi38i")
+_e_name = "NEXUSBLITZ"
+_e_modes = Dictionary[String, ExtResource("1_bi2op")]({
+"NEXUSBLITZ": ExtResource("2_mtgc7")
+})
+_e_file_name = "slimebackground"

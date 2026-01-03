@@ -1,0 +1,68 @@
+[gd_scene load_steps=5 format=3 uid="uid://dlc5mg4fk557v"]
+
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_lynwh"]
+[ext_resource type="StyleBox" uid="uid://d0as54kh6ssnm" path="res://Global_Resources/StyleBoxes/Default_Panel.tres" id="2"]
+[ext_resource type="Script" uid="uid://coswssyov7rhf" path="res://Scenes/Main/Lobby/Summoner_Entry/Scripts/Summoner_Entry.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://gu3ikyxttvmt" path="res://Scenes/Main/Lobby/Summoner_Entry/Sprites/Crown.png" id="4"]
+
+[node name="Summoner_Entry" type="VBoxContainer"]
+offset_right = 200.0
+offset_bottom = 324.0
+theme = ExtResource("1_lynwh")
+theme_override_constants/separation = 0
+alignment = 2
+script = ExtResource("3")
+
+[node name="Crown" type="TextureRect" parent="."]
+show_behind_parent = true
+custom_minimum_size = Vector2(48, 24)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("4")
+stretch_mode = 3
+
+[node name="Panel" type="PanelContainer" parent="."]
+show_behind_parent = true
+custom_minimum_size = Vector2(200, 300)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = ExtResource("2")
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Name" type="ScrollContainer" parent="Panel/Margin/VBox"]
+custom_minimum_size = Vector2(0, 23)
+layout_mode = 2
+follow_focus = true
+vertical_scroll_mode = 0
+
+[node name="Value" type="Label" parent="Panel/Margin/VBox/Name"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Olaf"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Panel/Margin/VBox"]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Level" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Give_Host" type="Button" parent="Panel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 10
+text = "LOBBY_GIVE_HOST"

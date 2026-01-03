@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://cy55jolr0emnx"]
+
+[ext_resource type="Script" uid="uid://ekskbwpw02am" path="res://Databases/Champ_Stats/Champ_Stat_Data.gd" id="1_c1hto"]
+
+[resource]
+script = ExtResource("1_c1hto")
+_e_loc_id = "STATS_CURRENT_HEALTH"

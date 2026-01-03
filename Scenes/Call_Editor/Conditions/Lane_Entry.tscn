@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://bx8hp3ltir7y7"]
+
+[ext_resource type="PackedScene" uid="uid://b0dkq6cj3bxei" path="res://Scenes/Call_Editor/Conditions/Scroll_List.tscn" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_22iu3"]
+[ext_resource type="Script" uid="uid://b0vpvoxm50j06" path="res://Scenes/Call_Editor/Conditions/Scripts/Lane_Entry.gd" id="2"]
+
+[node name="Lane_Idx" type="HBoxContainer"]
+offset_right = 106.0
+offset_bottom = 70.0
+size_flags_horizontal = 3
+theme = ExtResource("1_22iu3")
+theme_override_constants/separation = 16
+script = ExtResource("2")
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Scroll_List" parent="." instance=ExtResource("1")]
+layout_mode = 2

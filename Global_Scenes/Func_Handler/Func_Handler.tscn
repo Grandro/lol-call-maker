@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dko2bbvwdvjsl"]
+
+[ext_resource type="Script" uid="uid://cekdtg3xepusi" path="res://Global_Scenes/Func_Handler/Scripts/Func_Handler.gd" id="1"]
+
+[node name="Func_Handler" type="Node"]
+script = ExtResource("1")
+
+[node name="Requests" type="Node" parent="."]

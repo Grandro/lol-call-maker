@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dwj6ke72d4xdm"]
+
+[ext_resource type="Script" uid="uid://b2t5qjd4473tw" path="res://Scenes/Call_Editor/Call_Edit/Menus/Events/Condition_Entry/Inhib/Scripts/Inhib_Entry.gd" id="1"]
+[ext_resource type="Theme" uid="uid://sr7vsw5e1in6" path="res://Global_Resources/Themes/Minimal.tres" id="1_2xnwr"]
+
+[node name="Inhib_Entry" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_2xnwr")
+theme_override_constants/separation = 0
+script = ExtResource("1")
+
+[node name="Margin" type="Control" parent="."]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="Desc" type="Label" parent="."]
+layout_mode = 2

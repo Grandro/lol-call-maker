@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HTTPRequestData" load_steps=2 format=3 uid="uid://tpnve0aymcke"]
+
+[ext_resource type="Script" uid="uid://cw6m0vrxo4ik6" path="res://Databases/HTTP_Requests/HTTP_Request_Data.gd" id="1_5tcxe"]
+
+[resource]
+script = ExtResource("1_5tcxe")
+_e_url = "https://ddragon.leagueoflegends.com/cdn/languages.json"
